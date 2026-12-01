@@ -14,7 +14,7 @@
     "state": "MG",
     "region": "Sudeste",
     "eventType": "Interdição planejada por notícia pública",
-    "description": "Ponte Torta, na BR-265, é totalmente interditada entre Ilicínea e Carmo do Rio Claro - Jornal Folha Regional. Período informado: 2026-11-30T20:47:34Z até fim não identificado. Fontes consolidadas: Jornal Folha Regional; G1. Localização aproximada pelo corredor monitorado.1 h. Rastreio: primeiro registro em 2026-11-30T20:47:34Z; ativo há 8.1 h.",
+    "description": "Ponte Torta, na BR-265, é totalmente interditada entre Ilicínea e Carmo do Rio Claro - Jornal Folha Regional. Período informado: 2026-11-30T20:47:34Z até fim não identificado. Fontes consolidadas: Jornal Folha Regional; G1. Localização aproximada pelo corredor monitorado.1 h.1 h. Rastreio: primeiro registro em 2026-11-30T20:47:34Z; ativo há 8.1 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -50,10 +50,12 @@
     "newsFreshnessHours": 8.12,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-11-30T20:47:34Z",
-    "last_seen_at": "2026-12-01T04:54:58Z",
-    "active_duration_hours": 8.12,
+    "last_seen_at": "2026-12-01T04:55:18Z",
+    "active_duration_hours": 8.13,
     "active_duration_label": "8.1 h",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "news_signature": "5f46ec6ed6c55bb0949e919c",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -70,7 +72,7 @@
     "state": "DF",
     "region": "Centro-Oeste",
     "eventType": "Interdição planejada por notícia pública",
-    "description": "BR-040 é totalmente interditada após queda de árvore em Itabirito - Por Dentro de Minas. Período informado: 2026-11-30T19:50:39Z até fim não identificado. Fontes consolidadas: Notícias públicas - Por Dentro de Minas. Localização aproximada pelo corredor monitorado.1 h. Rastreio: primeiro registro em 2026-11-30T19:50:39Z; ativo há 9.1 h.",
+    "description": "BR-040 é totalmente interditada após queda de árvore em Itabirito - Por Dentro de Minas. Período informado: 2026-11-30T19:50:39Z até fim não identificado. Fontes consolidadas: Notícias públicas - Por Dentro de Minas. Localização aproximada pelo corredor monitorado.1 h.1 h. Rastreio: primeiro registro em 2026-11-30T19:50:39Z; ativo há 9.1 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -100,9 +102,11 @@
     "newsFreshnessHours": 9.07,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-11-30T19:50:39Z",
-    "last_seen_at": "2026-12-01T04:54:58Z",
-    "active_duration_hours": 9.07,
+    "last_seen_at": "2026-12-01T04:55:18Z",
+    "active_duration_hours": 9.08,
     "active_duration_label": "9.1 h",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "news_signature": "c0d848fdb0a38b22d2aa66de",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   }
 ]
