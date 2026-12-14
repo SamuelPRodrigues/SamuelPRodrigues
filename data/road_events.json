@@ -9,7 +9,7 @@
     "lat": -19.916,
     "lon": -43.934,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "Trecho da MG-050 será interditado nesta terça-feira (15/12) para detonação de rocha - Tapiraí TV. Fontes consolidadas: Notícias públicas - Tapiraí TV. Localização aproximada pelo corredor monitorado.6 h.6 h. Rastreio: primeiro registro em 2026-12-14T04:00:05Z; ativo há 6.7 h.",
+    "description": "Trecho da MG-050 será interditado nesta terça-feira (15/12) para detonação de rocha - Tapiraí TV. Fontes consolidadas: Notícias públicas - Tapiraí TV. Localização aproximada pelo corredor monitorado.6 h.6 h.7 h. Rastreio: primeiro registro em 2026-12-14T04:00:05Z; ativo há 6.7 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -36,13 +36,15 @@
     "newsFreshnessHours": 6.63,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-14T04:00:05Z",
-    "last_seen_at": "2026-12-14T10:38:50Z",
+    "last_seen_at": "2026-12-14T10:39:06Z",
     "active_duration_hours": 6.65,
     "active_duration_label": "6.7 h",
     "lifecycle_status": "active",
     "tracker_reason": "seen_in_current_feed",
     "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
-    "detectedRoad": "MG-050"
+    "detectedRoad": "MG-050",
+    "news_signature": "83c7bc501a2fa2eee99c063f",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -54,7 +56,7 @@
     "lat": -9.665,
     "lon": -35.735,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "Colisão entre duas carretas e um carro deixa cinco feridos e interdita BR-101(RJ) - Estradas. Fontes consolidadas: Notícias públicas - Estradas. Localização aproximada pelo corredor monitorado.9 h.9 h. Rastreio: primeiro registro em 2026-12-14T00:42:20Z; ativo há 9.9 h.",
+    "description": "Colisão entre duas carretas e um carro deixa cinco feridos e interdita BR-101(RJ) - Estradas. Fontes consolidadas: Notícias públicas - Estradas. Localização aproximada pelo corredor monitorado.9 h.9 h.9 h. Rastreio: primeiro registro em 2026-12-14T00:42:20Z; ativo há 9.9 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -81,11 +83,13 @@
     "newsFreshnessHours": 9.92,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-14T00:42:20Z",
-    "last_seen_at": "2026-12-14T10:38:50Z",
-    "active_duration_hours": 9.94,
+    "last_seen_at": "2026-12-14T10:39:06Z",
+    "active_duration_hours": 9.95,
     "active_duration_label": "9.9 h",
     "lifecycle_status": "active",
     "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "news_signature": "2166494fade7ba0069fa60eb",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   }
 ]
