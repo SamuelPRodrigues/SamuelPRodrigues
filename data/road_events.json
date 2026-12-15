@@ -9,7 +9,7 @@
     "lat": -15.601,
     "lon": -56.097,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "Com nível do Rio Amambai em elevação, BR-163 segue bloqueada em Naviraí - Prefeitura de Naviraí. Fontes consolidadas: Notícias públicas - Prefeitura de Naviraí. Localização aproximada pelo corredor monitorado.2 h. Rastreio: primeiro registro em 2026-12-14T20:44:36Z; ativo há 11.2 h.",
+    "description": "Com nível do Rio Amambai em elevação, BR-163 segue bloqueada em Naviraí - Prefeitura de Naviraí. Fontes consolidadas: Notícias públicas - Prefeitura de Naviraí. Localização aproximada pelo corredor monitorado.2 h.2 h. Rastreio: primeiro registro em 2026-12-14T20:44:36Z; ativo há 11.2 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -36,12 +36,14 @@
     "newsFreshnessHours": 11.2,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-14T20:44:36Z",
-    "last_seen_at": "2026-12-15T07:56:20Z",
+    "last_seen_at": "2026-12-15T07:56:36Z",
     "active_duration_hours": 11.2,
     "active_duration_label": "11.2 h",
     "lifecycle_status": "active",
     "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "news_signature": "f6d6477e41c175a51376a02d",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -58,7 +60,7 @@
     "state": "SC",
     "region": "Sul",
     "eventType": "Interdição planejada por notícia pública",
-    "description": "BR-470 segue totalmente interditada no trevo de Curitibanos e não há previsão de liberação - Jornal A Semana. Período informado: 2026-12-14T21:07:52Z até fim não identificado. Fontes consolidadas: Notícias públicas - Jornal A Semana. Localização aproximada pelo corredor monitorado.8 h. Rastreio: primeiro registro em 2026-12-14T21:07:52Z; ativo há 10.8 h.",
+    "description": "BR-470 segue totalmente interditada no trevo de Curitibanos e não há previsão de liberação - Jornal A Semana. Período informado: 2026-12-14T21:07:52Z até fim não identificado. Fontes consolidadas: Notícias públicas - Jornal A Semana. Localização aproximada pelo corredor monitorado.8 h.8 h. Rastreio: primeiro registro em 2026-12-14T21:07:52Z; ativo há 10.8 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -88,10 +90,12 @@
     "newsFreshnessHours": 10.81,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-14T21:07:52Z",
-    "last_seen_at": "2026-12-15T07:56:20Z",
+    "last_seen_at": "2026-12-15T07:56:36Z",
     "active_duration_hours": 10.81,
     "active_duration_label": "10.8 h",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "news_signature": "e1ae9f534c462ee22720939d",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -108,7 +112,7 @@
     "state": "MS",
     "region": "Centro-Oeste",
     "eventType": "Interdição planejada por notícia pública",
-    "description": "Rio Amambai volta a subir e BR-163 segue totalmente interditada entre Naviraí e Itaquiraí - Folha de Dourados. Período informado: 2026-12-14T20:44:05Z até fim não identificado. Fontes consolidadas: Folha de Dourados. Localização aproximada pelo corredor monitorado.2 h. Rastreio: primeiro registro em 2026-12-14T20:44:05Z; ativo há 11.2 h.",
+    "description": "Rio Amambai volta a subir e BR-163 segue totalmente interditada entre Naviraí e Itaquiraí - Folha de Dourados. Período informado: 2026-12-14T20:44:05Z até fim não identificado. Fontes consolidadas: Folha de Dourados. Localização aproximada pelo corredor monitorado.2 h.2 h. Rastreio: primeiro registro em 2026-12-14T20:44:05Z; ativo há 11.2 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -138,9 +142,11 @@
     "newsFreshnessHours": 11.2,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-14T20:44:05Z",
-    "last_seen_at": "2026-12-15T07:56:20Z",
-    "active_duration_hours": 11.2,
+    "last_seen_at": "2026-12-15T07:56:36Z",
+    "active_duration_hours": 11.21,
     "active_duration_label": "11.2 h",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "news_signature": "c1c7235964ed19868de72fe3",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   }
 ]
