@@ -9,7 +9,7 @@
     "lat": -26.919,
     "lon": -49.066,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "Água baixa no trevo da BR-470, mas rodovia segue bloqueada em Curitibanos. Fontes consolidadas: Notícias públicas - Portal Via Pública. Localização aproximada pelo corredor monitorado.4 h. Rastreio: primeiro registro em 2026-12-15T23:11:38Z; ativo há 4.4 h.",
+    "description": "Água baixa no trevo da BR-470, mas rodovia segue bloqueada em Curitibanos. Fontes consolidadas: Notícias públicas - Portal Via Pública. Localização aproximada pelo corredor monitorado.4 h.4 h. Rastreio: primeiro registro em 2026-12-15T23:11:38Z; ativo há 4.4 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -36,12 +36,14 @@
     "newsFreshnessHours": 4.43,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-15T23:11:38Z",
-    "last_seen_at": "2026-12-16T03:37:35Z",
-    "active_duration_hours": 4.43,
+    "last_seen_at": "2026-12-16T03:37:48Z",
+    "active_duration_hours": 4.44,
     "active_duration_label": "4.4 h",
     "lifecycle_status": "active",
     "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "news_signature": "d8b13ae8d83e9179009428b5",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -53,7 +55,7 @@
     "lat": -25.428,
     "lon": -49.273,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "Trecho da PR-323 em Cruzeiro do Oeste está totalmente interditado - Jornal Ilustrado. Fontes consolidadas: Notícias públicas - Jornal Ilustrado. Localização aproximada pelo corredor monitorado.2 h. Rastreio: primeiro registro em 2026-12-15T19:24:21Z; ativo há 8.2 h.",
+    "description": "Trecho da PR-323 em Cruzeiro do Oeste está totalmente interditado - Jornal Ilustrado. Fontes consolidadas: Notícias públicas - Jornal Ilustrado. Localização aproximada pelo corredor monitorado.2 h.2 h. Rastreio: primeiro registro em 2026-12-15T19:24:21Z; ativo há 8.2 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -80,12 +82,14 @@
     "newsFreshnessHours": 8.22,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-15T19:24:21Z",
-    "last_seen_at": "2026-12-16T03:37:35Z",
+    "last_seen_at": "2026-12-16T03:37:48Z",
     "active_duration_hours": 8.22,
     "active_duration_label": "8.2 h",
     "lifecycle_status": "active",
     "tracker_reason": "seen_in_current_feed",
     "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
-    "detectedRoad": "PR-323"
+    "detectedRoad": "PR-323",
+    "news_signature": "b93ba457004588f3f58a77d8",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   }
 ]
