@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T20:01:28Z",
+  "updatedAt": "2026-12-17T23:30:42Z",
   "source": "supabase",
   "storageMode": "permanent_history",
   "rows": [
@@ -238,12 +238,12 @@
     {
       "event_id": "4b77a21be9335f9b7eb7c3e4",
       "stable_event_id": "4b77a21be9335f9b7eb7c3e4",
-      "observation_hash": "6076d49a7d1d065242eeebc3",
+      "observation_hash": "e52e6637f00e309c6aec7154",
       "snapshot_bucket": "",
-      "snapshot_at": "2026-12-17T20:01:22+00:00",
+      "snapshot_at": "2026-12-17T23:30:36+00:00",
       "first_seen_at": "2026-12-17T20:01:22+00:00",
-      "last_seen_at": "2026-12-17T20:01:22+00:00",
-      "updated_at": "2026-12-17T20:01:23.832115+00:00",
+      "last_seen_at": "2026-12-17T23:30:36+00:00",
+      "updated_at": "2026-12-17T23:30:38.285262+00:00",
       "source_type": "road",
       "category": "",
       "event_type": "Interdição ou bloqueio por notícia pública",
@@ -259,8 +259,8 @@
       "description": "Acidente entre carreta e carro interdita Fernão Dias, em Perdões, MG.. Fontes consolidadas: Notícias públicas - G1. Localização aproximada pelo corredor monitorado.",
       "source": "Notícias públicas - G1",
       "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPa0phTk5hYjFjbF9ZcDN1d3IyX2ltaTNmQ18ySk0xTXAwTGRCdUUwMjJVSmNzeVM4R3RyZlRITFBISnQyN1UyTUtoRkJhMzdILTlYOFM2V0x1b2lkZFNYSFNyMWQtV1lWc2hnRXlqYXU5SlhicmFzZW90YU4wcXFKYVFNUU5seTAzaTc1bmkzRkZhcXJwNElDUThuM1BJQnRwTVNtdV9Hc3F2RjlncFBvdXNTYUF4WTVab3c0c2NlZVhCRXJndHk00gHWAUFVX3lxTE4zdS16TmhFV3QwTElrbVFYcWM4X0pXVmphQUpETVZzdlNaakZCZFZ5UWZxMWNydTV0elBHSjBsSWNIRkd5cVh4M1d6V1pmb1gzSk1SVFZzdlVxYTRCckdiTDJ0X1dlTzVvS1RHZmVqaGE3UVRHZTJXMEdPcU0zSHV0Q3FHcWw3YXRGdkltYmJyWXFYcFYtQVY5cFoxeW1YTU4yejdmbW9sZmtpczd0dDZ6NmlkX1VqUXBtUWduMlFDd0VZT2R4b1JvdHBoR2RwT0hDLWpHYUE",
-      "total_snapshots": 1,
-      "estimated_hours": 0.25,
+      "total_snapshots": 2,
+      "estimated_hours": 0.5,
       "active": true,
       "storage": "supabase",
       "sourceProvider": "Noticias publicas consolidadas",
@@ -271,7 +271,179 @@
           "source": "Notícias públicas - G1",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPa0phTk5hYjFjbF9ZcDN1d3IyX2ltaTNmQ18ySk0xTXAwTGRCdUUwMjJVSmNzeVM4R3RyZlRITFBISnQyN1UyTUtoRkJhMzdILTlYOFM2V0x1b2lkZFNYSFNyMWQtV1lWc2hnRXlqYXU5SlhicmFzZW90YU4wcXFKYVFNUU5seTAzaTc1bmkzRkZhcXJwNElDUThuM1BJQnRwTVNtdV9Hc3F2RjlncFBvdXNTYUF4WTVab3c0c2NlZVhCRXJndHk00gHWAUFVX3lxTE4zdS16TmhFV3QwTElrbVFYcWM4X0pXVmphQUpETVZzdlNaakZCZFZ5UWZxMWNydTV0elBHSjBsSWNIRkd5cVh4M1d6V1pmb1gzSk1SVFZzdlVxYTRCckdiTDJ0X1dlTzVvS1RHZmVqaGE3UVRHZTJXMEdPcU0zSHV0Q3FHcWw3YXRGdkltYmJyWXFYcFYtQVY5cFoxeW1YTU4yejdmbW9sZmtpczd0dDZ6NmlkX1VqUXBtUWduMlFDd0VZT2R4b1JvdHBoR2RwT0hDLWpHYUE",
           "headline": "Acidente entre carreta e carro interdita Fernão Dias, em Perdões, MG.",
-          "date": "2026-12-17T20:01:23.832115+00:00"
+          "date": "2026-12-17T23:30:38.285262+00:00"
+        }
+      ],
+      "sourceCount": 1,
+      "dedupedFrom": 1,
+      "duplicatePolicy": "Noticias publicas da mesma situacao rodoviaria ou da mesma matéria sao consolidadas em um unico evento."
+    },
+    {
+      "event_id": "77c5bff6ce42ac54bdfcf5b5",
+      "stable_event_id": "77c5bff6ce42ac54bdfcf5b5",
+      "observation_hash": "43a0967837cd5bb4d7b87dd5",
+      "snapshot_bucket": "",
+      "snapshot_at": "2026-12-17T23:30:36+00:00",
+      "first_seen_at": "2026-12-17T23:30:37+00:00",
+      "last_seen_at": "2026-12-17T23:30:36+00:00",
+      "updated_at": "2026-12-17T23:30:38.285262+00:00",
+      "source_type": "road",
+      "category": "",
+      "event_type": "Interdição ou bloqueio por notícia pública",
+      "name": "Interdição ou bloqueio por notícia pública • BR-463",
+      "risk": 69,
+      "severity": "Alto",
+      "lat": -22.536,
+      "lon": -55.725,
+      "city": "Interdição ou bloqueio por notícia pública • BR-463",
+      "state": "",
+      "region": "Sem região",
+      "road": "BR-463",
+      "description": "Rio Dourados atinge estrutura de ponte e força bloqueio na BR-463 - Campo Grande News.. Fontes consolidadas: Notícias públicas - Campo Grande News + 1 fonte(s). Localização aproximada pelo corredor monitorado.",
+      "source": "Notícias públicas - Campo Grande News + 1 fonte(s)",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdEZPRXN4b0FVeW52YmlRbW9pR1EzcG84N2NZOGk5YXl2T1pRQXFmY0Zzc2pWTE5LSk9JLVI4aDEwY0VRQXg1MEwxYUU5Sl9mVjNncnUtVGVQblVYSmYzeWtzZGx2UkpWSFVleF8ySHV1UXk3WnVvdTlabXlhREpmVENvVWx0UHpZbzRYSFE0OTFhV1p4ZGs1d010c3BrODZ3Y2NfX2F5Q1A1MWVUaWVxQ3premM1WGJU",
+      "total_snapshots": 1,
+      "estimated_hours": 0.25,
+      "active": true,
+      "storage": "supabase",
+      "sourceProvider": "Noticias publicas consolidadas",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdEZPRXN4b0FVeW52YmlRbW9pR1EzcG84N2NZOGk5YXl2T1pRQXFmY0Zzc2pWTE5LSk9JLVI4aDEwY0VRQXg1MEwxYUU5Sl9mVjNncnUtVGVQblVYSmYzeWtzZGx2UkpWSFVleF8ySHV1UXk3WnVvdTlabXlhREpmVENvVWx0UHpZbzRYSFE0OTFhV1p4ZGs1d010c3BrODZ3Y2NfX2F5Q1A1MWVUaWVxQ3premM1WGJU",
+      "headline": "Rio Dourados atinge estrutura de ponte e força bloqueio na BR-463 - Campo Grande News.",
+      "sources": [
+        {
+          "source": "Notícias públicas - Campo Grande News + 1 fonte(s)",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdEZPRXN4b0FVeW52YmlRbW9pR1EzcG84N2NZOGk5YXl2T1pRQXFmY0Zzc2pWTE5LSk9JLVI4aDEwY0VRQXg1MEwxYUU5Sl9mVjNncnUtVGVQblVYSmYzeWtzZGx2UkpWSFVleF8ySHV1UXk3WnVvdTlabXlhREpmVENvVWx0UHpZbzRYSFE0OTFhV1p4ZGs1d010c3BrODZ3Y2NfX2F5Q1A1MWVUaWVxQ3premM1WGJU",
+          "headline": "Rio Dourados atinge estrutura de ponte e força bloqueio na BR-463 - Campo Grande News.",
+          "date": "2026-12-17T23:30:38.285262+00:00"
+        }
+      ],
+      "sourceCount": 1,
+      "dedupedFrom": 1,
+      "duplicatePolicy": "Noticias publicas da mesma situacao rodoviaria ou da mesma matéria sao consolidadas em um unico evento."
+    },
+    {
+      "event_id": "c094cd414e6aafbaaa983fe1",
+      "stable_event_id": "c094cd414e6aafbaaa983fe1",
+      "observation_hash": "2d97364d7ebbfe9906f300ad",
+      "snapshot_bucket": "",
+      "snapshot_at": "2026-12-17T23:30:36+00:00",
+      "first_seen_at": "2026-12-17T23:30:37+00:00",
+      "last_seen_at": "2026-12-17T23:30:36+00:00",
+      "updated_at": "2026-12-17T23:30:38.285262+00:00",
+      "source_type": "road",
+      "category": "",
+      "event_type": "Interdição ou bloqueio por notícia pública",
+      "name": "Interdição ou bloqueio por notícia pública • BR-267",
+      "risk": 69,
+      "severity": "Alto",
+      "lat": -21.762,
+      "lon": -43.349,
+      "city": "Interdição ou bloqueio por notícia pública • BR-267",
+      "state": "",
+      "region": "Sudeste",
+      "road": "BR-267",
+      "description": "Ponte sobre Rio Brilhante será interditada nesta quinta-feira na BR-267 - JD1 Notícias.. Fontes consolidadas: Notícias públicas - JD1 Notícias + 1 fonte(s). Localização aproximada pelo corredor monitorado.",
+      "source": "Notícias públicas - JD1 Notícias + 1 fonte(s)",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVEdvTFpuVFd4Q1BNY2dfaHh0XzR3dkI2NXZFbk9vbnBiZW9nalZzV0t6bkZyMmhBMnE0aFQ1Ymo1Zko1OXV6S2FELUtDeHpyOGFxSUJKZXU5dnQzMEhQOU5OaklWMm44SDVPUklGYndvLXJEcVRONl9PRUJLXzNLUDdLQzlkVWIxazVrbjhwSmhUQnhHU0t1V2phSHF0SzhEdXZyemMtYzYwa00xczZocWRDOUo2Ni01bmFOODVzMmdiZw",
+      "total_snapshots": 1,
+      "estimated_hours": 0.25,
+      "active": true,
+      "storage": "supabase",
+      "sourceProvider": "Noticias publicas consolidadas",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVEdvTFpuVFd4Q1BNY2dfaHh0XzR3dkI2NXZFbk9vbnBiZW9nalZzV0t6bkZyMmhBMnE0aFQ1Ymo1Zko1OXV6S2FELUtDeHpyOGFxSUJKZXU5dnQzMEhQOU5OaklWMm44SDVPUklGYndvLXJEcVRONl9PRUJLXzNLUDdLQzlkVWIxazVrbjhwSmhUQnhHU0t1V2phSHF0SzhEdXZyemMtYzYwa00xczZocWRDOUo2Ni01bmFOODVzMmdiZw",
+      "headline": "Ponte sobre Rio Brilhante será interditada nesta quinta-feira na BR-267 - JD1 Notícias.",
+      "sources": [
+        {
+          "source": "Notícias públicas - JD1 Notícias + 1 fonte(s)",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVEdvTFpuVFd4Q1BNY2dfaHh0XzR3dkI2NXZFbk9vbnBiZW9nalZzV0t6bkZyMmhBMnE0aFQ1Ymo1Zko1OXV6S2FELUtDeHpyOGFxSUJKZXU5dnQzMEhQOU5OaklWMm44SDVPUklGYndvLXJEcVRONl9PRUJLXzNLUDdLQzlkVWIxazVrbjhwSmhUQnhHU0t1V2phSHF0SzhEdXZyemMtYzYwa00xczZocWRDOUo2Ni01bmFOODVzMmdiZw",
+          "headline": "Ponte sobre Rio Brilhante será interditada nesta quinta-feira na BR-267 - JD1 Notícias.",
+          "date": "2026-12-17T23:30:38.285262+00:00"
+        }
+      ],
+      "sourceCount": 1,
+      "dedupedFrom": 1,
+      "duplicatePolicy": "Noticias publicas da mesma situacao rodoviaria ou da mesma matéria sao consolidadas em um unico evento."
+    },
+    {
+      "event_id": "2ece21bd1a6c30cdb4ffdc40",
+      "stable_event_id": "2ece21bd1a6c30cdb4ffdc40",
+      "observation_hash": "d58c8a25f911b6ba2b2ae282",
+      "snapshot_bucket": "",
+      "snapshot_at": "2026-12-17T23:30:36+00:00",
+      "first_seen_at": "2026-12-17T15:43:01+00:00",
+      "last_seen_at": "2026-12-17T23:30:36+00:00",
+      "updated_at": "2026-12-17T23:30:38.285262+00:00",
+      "source_type": "road",
+      "category": "",
+      "event_type": "Interdição ou bloqueio por notícia pública",
+      "name": "Interdição ou bloqueio por notícia pública • BR-101",
+      "risk": 69,
+      "severity": "Alto",
+      "lat": -9.665,
+      "lon": -35.735,
+      "city": "Interdição ou bloqueio por notícia pública • BR-101",
+      "state": "",
+      "region": "Nordeste",
+      "road": "BR-101",
+      "description": "BR-101 será interditada hoje em Laguna, no Sul de SC.. Fontes consolidadas: Notícias públicas - G1 + 4 fonte(s). Localização aproximada pelo corredor monitorado.",
+      "source": "Notícias públicas - G1 + 4 fonte(s)",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVndILXNPYnhmZ09jaDhVbmd1bG1sRU5WWjFYSjFqZGFuNXdSTm5QMDh5MFUxUkctMHdQdDZRU1g0ZHBFMjhFY2l2aU5EdU5DcXRmVXVtbmFMQVQ4R3VTQ2poWDZVd1NsZWVsV210RUNuU0d6WFZCcDVZZzlaYUYzaWUySWVJYlU4ZEprUGVPSmU4a0VVYkx2czVZOW9KXzFpN1U3SEFuYkJ1S3B6SmhoODZtVWMtQnVIc2VIOV9fT0pBekdzTWJkVDd3djFVNXdKQVhSQkc2Z0_SAecBQVVfeXFMTzJSQl9HcW5BSkpkVVZyMkU4MzJ3aXNXdEMxQVhiQjFkY0FjTlE0a1FLYUx2VERkSTQzUFlfY0lwaUNfLVBHbGRJZ09rQW1ZR3lNOTZwdHNuQTQtSDZzNnpBbi1RcWJsbnpoLVZJeUQzN0hKeDBxVXpBMFNyN1c0RHlycXJxZzlyV3JkZ3RZSjZPQ0t4RUFVX2pxcmlmY0Fkd3BTbE5nSjlkcDd1RXN2MGhEQndIZjYtT2JKNEtFWTB0NVhCVTliaDNBaHFUajNXVElrTkc1YlMzb3dzcWoxYnlGQkxLYngw",
+      "total_snapshots": 3,
+      "estimated_hours": 0.75,
+      "active": true,
+      "storage": "supabase",
+      "sourceProvider": "Noticias publicas consolidadas",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVndILXNPYnhmZ09jaDhVbmd1bG1sRU5WWjFYSjFqZGFuNXdSTm5QMDh5MFUxUkctMHdQdDZRU1g0ZHBFMjhFY2l2aU5EdU5DcXRmVXVtbmFMQVQ4R3VTQ2poWDZVd1NsZWVsV210RUNuU0d6WFZCcDVZZzlaYUYzaWUySWVJYlU4ZEprUGVPSmU4a0VVYkx2czVZOW9KXzFpN1U3SEFuYkJ1S3B6SmhoODZtVWMtQnVIc2VIOV9fT0pBekdzTWJkVDd3djFVNXdKQVhSQkc2Z0_SAecBQVVfeXFMTzJSQl9HcW5BSkpkVVZyMkU4MzJ3aXNXdEMxQVhiQjFkY0FjTlE0a1FLYUx2VERkSTQzUFlfY0lwaUNfLVBHbGRJZ09rQW1ZR3lNOTZwdHNuQTQtSDZzNnpBbi1RcWJsbnpoLVZJeUQzN0hKeDBxVXpBMFNyN1c0RHlycXJxZzlyV3JkZ3RZSjZPQ0t4RUFVX2pxcmlmY0Fkd3BTbE5nSjlkcDd1RXN2MGhEQndIZjYtT2JKNEtFWTB0NVhCVTliaDNBaHFUajNXVElrTkc1YlMzb3dzcWoxYnlGQkxLYngw",
+      "headline": "BR-101 será interditada hoje em Laguna, no Sul de SC.",
+      "sources": [
+        {
+          "source": "Notícias públicas - G1 + 4 fonte(s)",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVndILXNPYnhmZ09jaDhVbmd1bG1sRU5WWjFYSjFqZGFuNXdSTm5QMDh5MFUxUkctMHdQdDZRU1g0ZHBFMjhFY2l2aU5EdU5DcXRmVXVtbmFMQVQ4R3VTQ2poWDZVd1NsZWVsV210RUNuU0d6WFZCcDVZZzlaYUYzaWUySWVJYlU4ZEprUGVPSmU4a0VVYkx2czVZOW9KXzFpN1U3SEFuYkJ1S3B6SmhoODZtVWMtQnVIc2VIOV9fT0pBekdzTWJkVDd3djFVNXdKQVhSQkc2Z0_SAecBQVVfeXFMTzJSQl9HcW5BSkpkVVZyMkU4MzJ3aXNXdEMxQVhiQjFkY0FjTlE0a1FLYUx2VERkSTQzUFlfY0lwaUNfLVBHbGRJZ09rQW1ZR3lNOTZwdHNuQTQtSDZzNnpBbi1RcWJsbnpoLVZJeUQzN0hKeDBxVXpBMFNyN1c0RHlycXJxZzlyV3JkZ3RZSjZPQ0t4RUFVX2pxcmlmY0Fkd3BTbE5nSjlkcDd1RXN2MGhEQndIZjYtT2JKNEtFWTB0NVhCVTliaDNBaHFUajNXVElrTkc1YlMzb3dzcWoxYnlGQkxLYngw",
+          "headline": "BR-101 será interditada hoje em Laguna, no Sul de SC.",
+          "date": "2026-12-17T23:30:38.285262+00:00"
+        }
+      ],
+      "sourceCount": 1,
+      "dedupedFrom": 1,
+      "duplicatePolicy": "Noticias publicas da mesma situacao rodoviaria ou da mesma matéria sao consolidadas em um unico evento."
+    },
+    {
+      "event_id": "067e12d50e4f6589ed4af36e",
+      "stable_event_id": "067e12d50e4f6589ed4af36e",
+      "observation_hash": "14cd90de575e8514c7b0e08d",
+      "snapshot_bucket": "",
+      "snapshot_at": "2026-12-17T23:30:36+00:00",
+      "first_seen_at": "2026-12-17T15:43:01+00:00",
+      "last_seen_at": "2026-12-17T23:30:36+00:00",
+      "updated_at": "2026-12-17T23:30:38.285262+00:00",
+      "source_type": "road",
+      "category": "",
+      "event_type": "Interdição planejada por notícia pública",
+      "name": "Interdição planejada por notícia pública • BR-116",
+      "risk": 69,
+      "severity": "Alto",
+      "lat": -12.266,
+      "lon": -38.966,
+      "city": "Feira de Santana",
+      "state": "BA",
+      "region": "Nordeste",
+      "road": "BR-116",
+      "description": "Acidente com caminhão-tanque e van mantém BR-116 totalmente interditada em Teófilo Otoni nesta quinta-feira (17) - radioeducadoramg.com.br.. Fontes consolidadas: Notícias públicas - radioeducadoramg.com.br. Localização aproximada pelo corredor monitorado.",
+      "source": "Notícias públicas - radioeducadoramg.com.br",
+      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbDBIdHhyUF9sQWpmSEVINWF6SzlkejRhNHVpRldvS0hXMlRTVnF6QWZHaHF1YWVTSFlYZlpqUkNkbTlFbklzTWZYUEdJNTN3d1hvY3dFWVFZYk5Fc0NWa0JJN0hEVHFtdWtwTTFQaGtPNjFETWIyUi0za1FnZFFONDQ2VEs2V0dBZUEwOUI3dGNTQnZwZlBHa0tWMUF2Qmd6NjBwR2Z5X1FtNTNKX2kwU242WFFCTkNFdE9FOEhheFVPbzk3bWdfbTB0el9qT3RZOHRETTd3ZmxxVDA",
+      "total_snapshots": 3,
+      "estimated_hours": 0.75,
+      "active": true,
+      "storage": "supabase",
+      "sourceProvider": "Noticias publicas consolidadas",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbDBIdHhyUF9sQWpmSEVINWF6SzlkejRhNHVpRldvS0hXMlRTVnF6QWZHaHF1YWVTSFlYZlpqUkNkbTlFbklzTWZYUEdJNTN3d1hvY3dFWVFZYk5Fc0NWa0JJN0hEVHFtdWtwTTFQaGtPNjFETWIyUi0za1FnZFFONDQ2VEs2V0dBZUEwOUI3dGNTQnZwZlBHa0tWMUF2Qmd6NjBwR2Z5X1FtNTNKX2kwU242WFFCTkNFdE9FOEhheFVPbzk3bWdfbTB0el9qT3RZOHRETTd3ZmxxVDA",
+      "headline": "Acidente com caminhão-tanque e van mantém BR-116 totalmente interditada em Teófilo Otoni nesta quinta-feira (17) - radioeducadoramg.com.br.",
+      "sources": [
+        {
+          "source": "Notícias públicas - radioeducadoramg.com.br",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbDBIdHhyUF9sQWpmSEVINWF6SzlkejRhNHVpRldvS0hXMlRTVnF6QWZHaHF1YWVTSFlYZlpqUkNkbTlFbklzTWZYUEdJNTN3d1hvY3dFWVFZYk5Fc0NWa0JJN0hEVHFtdWtwTTFQaGtPNjFETWIyUi0za1FnZFFONDQ2VEs2V0dBZUEwOUI3dGNTQnZwZlBHa0tWMUF2Qmd6NjBwR2Z5X1FtNTNKX2kwU242WFFCTkNFdE9FOEhheFVPbzk3bWdfbTB0el9qT3RZOHRETTd3ZmxxVDA",
+          "headline": "Acidente com caminhão-tanque e van mantém BR-116 totalmente interditada em Teófilo Otoni nesta quinta-feira (17) - radioeducadoramg.com.br.",
+          "date": "2026-12-17T23:30:38.285262+00:00"
         }
       ],
       "sourceCount": 1,
@@ -314,92 +486,6 @@
           "source": "Notícias públicas - G1",
           "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRTlTYVktSV9sR1pPNS15X2p3ZUs0YkJDeUdRMG03WGgxeC1yeURlOEU0LVZkbkI0UE5oOUxMQTBQakxxYjNkUTlPaTcxeEpNVUNScjJGUGRRTzc1ZWd0Y1J4T0lNR2taNGU4SU5XZS01VEVqTG5pSXBVbmpQc2YzRm5qek9MQnlrTFZhOTBJZjlxUUt4QWYyWFdIanRiYlNZbHJ4N2pjOUVfdHVuVGw5enpPODNVMlF1NWlUZ2ZvejN1Y0dBZ1dSNmNRVnBlNnhjaWVVaThkMWpTei1lc0lVTFl1dW1OdWdD0gH3AUFVX3lxTE5LdFFDN0dDQ0c0VnlYbVdYdWZLY2NMSER1Yzl6TUJCdHhobGFUVkJSN19haWFzbmJ2OENmN1VBdV9YdFMxY2pDcEQwU1ZPenRNVEhrN0hwWkMxVW9vbDcxaWhrVGFnak5FRzNtTWU0dmtmT3gwcGpkN0VJV0lFTUVRdG01aUZFckhNM3NjU1h0ek0zUmZwRktXVHNTQ1EwbUxvSF80SGluLTFYU3dYVU5XNEk3X2Y2OWRFU0JydDRXckVlNFZrQmg5RWpDX1J6Z2dWVzdjOTJWZ2ppN2JnSWx0Q3g2czRSOElQWFcxQXpubFRKM3hsdTA",
           "headline": "Acidente entre duas carretas deixa BR-277 parcialmente bloqueada em Campo Largo.",
-          "date": "2026-12-17T20:01:23.832115+00:00"
-        }
-      ],
-      "sourceCount": 1,
-      "dedupedFrom": 1,
-      "duplicatePolicy": "Noticias publicas da mesma situacao rodoviaria ou da mesma matéria sao consolidadas em um unico evento."
-    },
-    {
-      "event_id": "2ece21bd1a6c30cdb4ffdc40",
-      "stable_event_id": "2ece21bd1a6c30cdb4ffdc40",
-      "observation_hash": "36ecccb848f09b5fa078e788",
-      "snapshot_bucket": "",
-      "snapshot_at": "2026-12-17T20:01:22+00:00",
-      "first_seen_at": "2026-12-17T15:43:01+00:00",
-      "last_seen_at": "2026-12-17T20:01:22+00:00",
-      "updated_at": "2026-12-17T20:01:23.832115+00:00",
-      "source_type": "road",
-      "category": "",
-      "event_type": "Interdição ou bloqueio por notícia pública",
-      "name": "Interdição ou bloqueio por notícia pública • BR-101",
-      "risk": 69,
-      "severity": "Alto",
-      "lat": -9.665,
-      "lon": -35.735,
-      "city": "Interdição ou bloqueio por notícia pública • BR-101",
-      "state": "",
-      "region": "Nordeste",
-      "road": "BR-101",
-      "description": "BR-101 será interditada hoje em Laguna, no Sul de SC.. Fontes consolidadas: Notícias públicas - G1 + 2 fonte(s). Localização aproximada pelo corredor monitorado.",
-      "source": "Notícias públicas - G1 + 2 fonte(s)",
-      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVndILXNPYnhmZ09jaDhVbmd1bG1sRU5WWjFYSjFqZGFuNXdSTm5QMDh5MFUxUkctMHdQdDZRU1g0ZHBFMjhFY2l2aU5EdU5DcXRmVXVtbmFMQVQ4R3VTQ2poWDZVd1NsZWVsV210RUNuU0d6WFZCcDVZZzlaYUYzaWUySWVJYlU4ZEprUGVPSmU4a0VVYkx2czVZOW9KXzFpN1U3SEFuYkJ1S3B6SmhoODZtVWMtQnVIc2VIOV9fT0pBekdzTWJkVDd3djFVNXdKQVhSQkc2Z0_SAecBQVVfeXFMTzJSQl9HcW5BSkpkVVZyMkU4MzJ3aXNXdEMxQVhiQjFkY0FjTlE0a1FLYUx2VERkSTQzUFlfY0lwaUNfLVBHbGRJZ09rQW1ZR3lNOTZwdHNuQTQtSDZzNnpBbi1RcWJsbnpoLVZJeUQzN0hKeDBxVXpBMFNyN1c0RHlycXJxZzlyV3JkZ3RZSjZPQ0t4RUFVX2pxcmlmY0Fkd3BTbE5nSjlkcDd1RXN2MGhEQndIZjYtT2JKNEtFWTB0NVhCVTliaDNBaHFUajNXVElrTkc1YlMzb3dzcWoxYnlGQkxLYngw",
-      "total_snapshots": 2,
-      "estimated_hours": 0.5,
-      "active": true,
-      "storage": "supabase",
-      "sourceProvider": "Noticias publicas consolidadas",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVndILXNPYnhmZ09jaDhVbmd1bG1sRU5WWjFYSjFqZGFuNXdSTm5QMDh5MFUxUkctMHdQdDZRU1g0ZHBFMjhFY2l2aU5EdU5DcXRmVXVtbmFMQVQ4R3VTQ2poWDZVd1NsZWVsV210RUNuU0d6WFZCcDVZZzlaYUYzaWUySWVJYlU4ZEprUGVPSmU4a0VVYkx2czVZOW9KXzFpN1U3SEFuYkJ1S3B6SmhoODZtVWMtQnVIc2VIOV9fT0pBekdzTWJkVDd3djFVNXdKQVhSQkc2Z0_SAecBQVVfeXFMTzJSQl9HcW5BSkpkVVZyMkU4MzJ3aXNXdEMxQVhiQjFkY0FjTlE0a1FLYUx2VERkSTQzUFlfY0lwaUNfLVBHbGRJZ09rQW1ZR3lNOTZwdHNuQTQtSDZzNnpBbi1RcWJsbnpoLVZJeUQzN0hKeDBxVXpBMFNyN1c0RHlycXJxZzlyV3JkZ3RZSjZPQ0t4RUFVX2pxcmlmY0Fkd3BTbE5nSjlkcDd1RXN2MGhEQndIZjYtT2JKNEtFWTB0NVhCVTliaDNBaHFUajNXVElrTkc1YlMzb3dzcWoxYnlGQkxLYngw",
-      "headline": "BR-101 será interditada hoje em Laguna, no Sul de SC.",
-      "sources": [
-        {
-          "source": "Notícias públicas - G1 + 2 fonte(s)",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVndILXNPYnhmZ09jaDhVbmd1bG1sRU5WWjFYSjFqZGFuNXdSTm5QMDh5MFUxUkctMHdQdDZRU1g0ZHBFMjhFY2l2aU5EdU5DcXRmVXVtbmFMQVQ4R3VTQ2poWDZVd1NsZWVsV210RUNuU0d6WFZCcDVZZzlaYUYzaWUySWVJYlU4ZEprUGVPSmU4a0VVYkx2czVZOW9KXzFpN1U3SEFuYkJ1S3B6SmhoODZtVWMtQnVIc2VIOV9fT0pBekdzTWJkVDd3djFVNXdKQVhSQkc2Z0_SAecBQVVfeXFMTzJSQl9HcW5BSkpkVVZyMkU4MzJ3aXNXdEMxQVhiQjFkY0FjTlE0a1FLYUx2VERkSTQzUFlfY0lwaUNfLVBHbGRJZ09rQW1ZR3lNOTZwdHNuQTQtSDZzNnpBbi1RcWJsbnpoLVZJeUQzN0hKeDBxVXpBMFNyN1c0RHlycXJxZzlyV3JkZ3RZSjZPQ0t4RUFVX2pxcmlmY0Fkd3BTbE5nSjlkcDd1RXN2MGhEQndIZjYtT2JKNEtFWTB0NVhCVTliaDNBaHFUajNXVElrTkc1YlMzb3dzcWoxYnlGQkxLYngw",
-          "headline": "BR-101 será interditada hoje em Laguna, no Sul de SC.",
-          "date": "2026-12-17T20:01:23.832115+00:00"
-        }
-      ],
-      "sourceCount": 1,
-      "dedupedFrom": 1,
-      "duplicatePolicy": "Noticias publicas da mesma situacao rodoviaria ou da mesma matéria sao consolidadas em um unico evento."
-    },
-    {
-      "event_id": "067e12d50e4f6589ed4af36e",
-      "stable_event_id": "067e12d50e4f6589ed4af36e",
-      "observation_hash": "306dbef5ef7e890fef1db8ef",
-      "snapshot_bucket": "",
-      "snapshot_at": "2026-12-17T20:01:22+00:00",
-      "first_seen_at": "2026-12-17T15:43:01+00:00",
-      "last_seen_at": "2026-12-17T20:01:22+00:00",
-      "updated_at": "2026-12-17T20:01:23.832115+00:00",
-      "source_type": "road",
-      "category": "",
-      "event_type": "Interdição planejada por notícia pública",
-      "name": "Interdição planejada por notícia pública • BR-116",
-      "risk": 69,
-      "severity": "Alto",
-      "lat": -12.266,
-      "lon": -38.966,
-      "city": "Feira de Santana",
-      "state": "BA",
-      "region": "Nordeste",
-      "road": "BR-116",
-      "description": "Acidente com caminhão-tanque e van mantém BR-116 totalmente interditada em Teófilo Otoni nesta quinta-feira (17) - radioeducadoramg.com.br.. Fontes consolidadas: Notícias públicas - radioeducadoramg.com.br. Localização aproximada pelo corredor monitorado.",
-      "source": "Notícias públicas - radioeducadoramg.com.br",
-      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbDBIdHhyUF9sQWpmSEVINWF6SzlkejRhNHVpRldvS0hXMlRTVnF6QWZHaHF1YWVTSFlYZlpqUkNkbTlFbklzTWZYUEdJNTN3d1hvY3dFWVFZYk5Fc0NWa0JJN0hEVHFtdWtwTTFQaGtPNjFETWIyUi0za1FnZFFONDQ2VEs2V0dBZUEwOUI3dGNTQnZwZlBHa0tWMUF2Qmd6NjBwR2Z5X1FtNTNKX2kwU242WFFCTkNFdE9FOEhheFVPbzk3bWdfbTB0el9qT3RZOHRETTd3ZmxxVDA",
-      "total_snapshots": 2,
-      "estimated_hours": 0.5,
-      "active": true,
-      "storage": "supabase",
-      "sourceProvider": "Noticias publicas consolidadas",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbDBIdHhyUF9sQWpmSEVINWF6SzlkejRhNHVpRldvS0hXMlRTVnF6QWZHaHF1YWVTSFlYZlpqUkNkbTlFbklzTWZYUEdJNTN3d1hvY3dFWVFZYk5Fc0NWa0JJN0hEVHFtdWtwTTFQaGtPNjFETWIyUi0za1FnZFFONDQ2VEs2V0dBZUEwOUI3dGNTQnZwZlBHa0tWMUF2Qmd6NjBwR2Z5X1FtNTNKX2kwU242WFFCTkNFdE9FOEhheFVPbzk3bWdfbTB0el9qT3RZOHRETTd3ZmxxVDA",
-      "headline": "Acidente com caminhão-tanque e van mantém BR-116 totalmente interditada em Teófilo Otoni nesta quinta-feira (17) - radioeducadoramg.com.br.",
-      "sources": [
-        {
-          "source": "Notícias públicas - radioeducadoramg.com.br",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbDBIdHhyUF9sQWpmSEVINWF6SzlkejRhNHVpRldvS0hXMlRTVnF6QWZHaHF1YWVTSFlYZlpqUkNkbTlFbklzTWZYUEdJNTN3d1hvY3dFWVFZYk5Fc0NWa0JJN0hEVHFtdWtwTTFQaGtPNjFETWIyUi0za1FnZFFONDQ2VEs2V0dBZUEwOUI3dGNTQnZwZlBHa0tWMUF2Qmd6NjBwR2Z5X1FtNTNKX2kwU242WFFCTkNFdE9FOEhheFVPbzk3bWdfbTB0el9qT3RZOHRETTd3ZmxxVDA",
-          "headline": "Acidente com caminhão-tanque e van mantém BR-116 totalmente interditada em Teófilo Otoni nesta quinta-feira (17) - radioeducadoramg.com.br.",
           "date": "2026-12-17T20:01:23.832115+00:00"
         }
       ],
@@ -30537,92 +30623,6 @@
       "duplicatePolicy": "Noticias publicas da mesma situacao rodoviaria ou da mesma matéria sao consolidadas em um unico evento."
     },
     {
-      "event_id": "8e0e5ef5ef866fa91d24a276",
-      "stable_event_id": "8e0e5ef5ef866fa91d24a276",
-      "observation_hash": "c94efa2437ba50b2ffa4e840",
-      "snapshot_bucket": "",
-      "snapshot_at": "2026-07-29T22:02:26+00:00",
-      "first_seen_at": "2026-07-29T19:47:10+00:00",
-      "last_seen_at": "2026-07-29T22:02:26+00:00",
-      "updated_at": "2026-07-29T22:02:28.18485+00:00",
-      "source_type": "road",
-      "category": "",
-      "event_type": "Interdição ou bloqueio por notícia pública",
-      "name": "Interdição ou bloqueio por notícia pública • BR-222",
-      "risk": 69,
-      "severity": "Alto",
-      "lat": -3.731,
-      "lon": -38.526,
-      "city": "Interdição ou bloqueio por notícia pública • BR-222",
-      "state": "",
-      "region": "Nordeste",
-      "road": "BR-222",
-      "description": "BR-222 vai ser interditada nesta quarta-feira - g1.globo.com.. Fontes consolidadas: Notícias públicas - g1.globo.com. Localização aproximada pelo corredor monitorado.",
-      "source": "Notícias públicas - g1.globo.com",
-      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeGVNVENpdGsteDRfNXlnN0JTTk92X3ZWRFlndHhpa0VVNlhrdDhlLThYRlduRDZzVTNRdXhiaUlMaklzeG9peW16RDE4dm81S1pjOTAwc3ZTNlFvWlVzLU1pNGJDaEt4YmZjOUZKeEFYNGJmdTV1WVllS1dQdjFPV21aRGNlMk1aQUFiOUtuaFZXTXFOanp6ZnBNcHU2S0ExTndsMTZZRzZ3Z2U0cm5aMDY1V0xpWUVH0gHHAUFVX3lxTE5ycmxuRGJDWFZzbkRRb0RnMUt5UUZlOFhUOEtNbzhybGRERk1oOElVTTk3S21lX19XWjEyeFJ0OE1nRi14YVYzUk1UaThvUUpNS0ExWnctOW8xbU9VVE5ZNE1oOVJqU3htVDlBZVp4TFNiQ1BmQ1lVQTc1ajd2Zmd2WGxXM2ZrRkdSVDhiUzNvQnZtM0Z3TVh5dC01cjBDV1ZjdXlOazJIaFNOeldlUG56VFM4eVRELTl4aWo4aXY2NjJHS1ppVVE",
-      "total_snapshots": 3,
-      "estimated_hours": 0.75,
-      "active": true,
-      "storage": "supabase",
-      "sourceProvider": "Noticias publicas consolidadas",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeGVNVENpdGsteDRfNXlnN0JTTk92X3ZWRFlndHhpa0VVNlhrdDhlLThYRlduRDZzVTNRdXhiaUlMaklzeG9peW16RDE4dm81S1pjOTAwc3ZTNlFvWlVzLU1pNGJDaEt4YmZjOUZKeEFYNGJmdTV1WVllS1dQdjFPV21aRGNlMk1aQUFiOUtuaFZXTXFOanp6ZnBNcHU2S0ExTndsMTZZRzZ3Z2U0cm5aMDY1V0xpWUVH0gHHAUFVX3lxTE5ycmxuRGJDWFZzbkRRb0RnMUt5UUZlOFhUOEtNbzhybGRERk1oOElVTTk3S21lX19XWjEyeFJ0OE1nRi14YVYzUk1UaThvUUpNS0ExWnctOW8xbU9VVE5ZNE1oOVJqU3htVDlBZVp4TFNiQ1BmQ1lVQTc1ajd2Zmd2WGxXM2ZrRkdSVDhiUzNvQnZtM0Z3TVh5dC01cjBDV1ZjdXlOazJIaFNOeldlUG56VFM4eVRELTl4aWo4aXY2NjJHS1ppVVE",
-      "headline": "BR-222 vai ser interditada nesta quarta-feira - g1.globo.com.",
-      "sources": [
-        {
-          "source": "Notícias públicas - g1.globo.com",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeGVNVENpdGsteDRfNXlnN0JTTk92X3ZWRFlndHhpa0VVNlhrdDhlLThYRlduRDZzVTNRdXhiaUlMaklzeG9peW16RDE4dm81S1pjOTAwc3ZTNlFvWlVzLU1pNGJDaEt4YmZjOUZKeEFYNGJmdTV1WVllS1dQdjFPV21aRGNlMk1aQUFiOUtuaFZXTXFOanp6ZnBNcHU2S0ExTndsMTZZRzZ3Z2U0cm5aMDY1V0xpWUVH0gHHAUFVX3lxTE5ycmxuRGJDWFZzbkRRb0RnMUt5UUZlOFhUOEtNbzhybGRERk1oOElVTTk3S21lX19XWjEyeFJ0OE1nRi14YVYzUk1UaThvUUpNS0ExWnctOW8xbU9VVE5ZNE1oOVJqU3htVDlBZVp4TFNiQ1BmQ1lVQTc1ajd2Zmd2WGxXM2ZrRkdSVDhiUzNvQnZtM0Z3TVh5dC01cjBDV1ZjdXlOazJIaFNOeldlUG56VFM4eVRELTl4aWo4aXY2NjJHS1ppVVE",
-          "headline": "BR-222 vai ser interditada nesta quarta-feira - g1.globo.com.",
-          "date": "2026-07-29T22:02:28.18485+00:00"
-        }
-      ],
-      "sourceCount": 1,
-      "dedupedFrom": 1,
-      "duplicatePolicy": "Noticias publicas da mesma situacao rodoviaria ou da mesma matéria sao consolidadas em um unico evento."
-    },
-    {
-      "event_id": "712c70961be31b7622e28a12",
-      "stable_event_id": "712c70961be31b7622e28a12",
-      "observation_hash": "a2d7f548297f113cbfa8d214",
-      "snapshot_bucket": "",
-      "snapshot_at": "2026-07-29T11:36:03+00:00",
-      "first_seen_at": "2026-07-29T01:18:20+00:00",
-      "last_seen_at": "2026-07-29T11:36:03+00:00",
-      "updated_at": "2026-07-29T11:36:04.395153+00:00",
-      "source_type": "road",
-      "category": "",
-      "event_type": "Interdição ou bloqueio por notícia pública",
-      "name": "Interdição ou bloqueio por notícia pública • BR-364",
-      "risk": 69,
-      "severity": "Alto",
-      "lat": -9.975,
-      "lon": -67.824,
-      "city": "Interdição ou bloqueio por notícia pública • BR-364",
-      "state": "",
-      "region": "Norte",
-      "road": "BR-364",
-      "description": "BR-364 fica interditada após acidente envolvendo carro e caminhão.. Fontes consolidadas: Notícias públicas - G1. Localização aproximada pelo corredor monitorado.",
-      "source": "Notícias públicas - G1",
-      "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcGJHdF9xT2NxMW5KdHdiUWtWRmZCYW04QkZnck1sNzNNaV9zblk3RkkzZVFPaUFkcG10THRqNFU5d3ZZZHd3RUlRb2xzeDJsSmR3STM0aDlJbXNuenZBSV8zaC1KVWtVVHotZENoOVMxYnd2SWNtNm1VVjU5SThJdmc2c0dXR0t3WkpBYjJxVjJFYTFfNGVFQjdEcWZRV0JSN1U0ZTlzd0ttWXNPNnJjR0E2Y3M2LUFrczVXMWpBSGd1endqeU1ENGVmVUEwR0xMeURRd2RnTWtNRXVzeFUwYUJLMEx5SXpDTEHSAfgBQVVfeXFMTWx1RlNvMHJYRGp3Vjd5dnEwTVRyY3M5eWFyNUVHdmxKdkRDTHk0bHlaaFFwMmJpVDYtY2RxZ2pGRXAyT1dZTF9GLWE2SHVoQ2VTQzBJeFFMTm5lUFV2Ry0xYjl3T2VYTnZsalN4NGlaNGYzTmczenVRTV9ud296QzRnUTNra3hwR1lUUFM2Z21kTUFiWmV2VDIxOEFDV0FkZ1JraFdlRkFvMDgwYklFYkdPQnNHeXZnaFhVT1V6S1JiTjRnbFE4WWkzS19LamozWldRUFJCb21ySXpBUTVVcnNqbWdrLVNCQ29VQ1BpV1dBR0hBZEh0b0I",
-      "total_snapshots": 46,
-      "estimated_hours": 11.5,
-      "active": true,
-      "storage": "supabase",
-      "sourceProvider": "Noticias publicas consolidadas",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcGJHdF9xT2NxMW5KdHdiUWtWRmZCYW04QkZnck1sNzNNaV9zblk3RkkzZVFPaUFkcG10THRqNFU5d3ZZZHd3RUlRb2xzeDJsSmR3STM0aDlJbXNuenZBSV8zaC1KVWtVVHotZENoOVMxYnd2SWNtNm1VVjU5SThJdmc2c0dXR0t3WkpBYjJxVjJFYTFfNGVFQjdEcWZRV0JSN1U0ZTlzd0ttWXNPNnJjR0E2Y3M2LUFrczVXMWpBSGd1endqeU1ENGVmVUEwR0xMeURRd2RnTWtNRXVzeFUwYUJLMEx5SXpDTEHSAfgBQVVfeXFMTWx1RlNvMHJYRGp3Vjd5dnEwTVRyY3M5eWFyNUVHdmxKdkRDTHk0bHlaaFFwMmJpVDYtY2RxZ2pGRXAyT1dZTF9GLWE2SHVoQ2VTQzBJeFFMTm5lUFV2Ry0xYjl3T2VYTnZsalN4NGlaNGYzTmczenVRTV9ud296QzRnUTNra3hwR1lUUFM2Z21kTUFiWmV2VDIxOEFDV0FkZ1JraFdlRkFvMDgwYklFYkdPQnNHeXZnaFhVT1V6S1JiTjRnbFE4WWkzS19LamozWldRUFJCb21ySXpBUTVVcnNqbWdrLVNCQ29VQ1BpV1dBR0hBZEh0b0I",
-      "headline": "BR-364 fica interditada após acidente envolvendo carro e caminhão.",
-      "sources": [
-        {
-          "source": "Notícias públicas - G1",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcGJHdF9xT2NxMW5KdHdiUWtWRmZCYW04QkZnck1sNzNNaV9zblk3RkkzZVFPaUFkcG10THRqNFU5d3ZZZHd3RUlRb2xzeDJsSmR3STM0aDlJbXNuenZBSV8zaC1KVWtVVHotZENoOVMxYnd2SWNtNm1VVjU5SThJdmc2c0dXR0t3WkpBYjJxVjJFYTFfNGVFQjdEcWZRV0JSN1U0ZTlzd0ttWXNPNnJjR0E2Y3M2LUFrczVXMWpBSGd1endqeU1ENGVmVUEwR0xMeURRd2RnTWtNRXVzeFUwYUJLMEx5SXpDTEHSAfgBQVVfeXFMTWx1RlNvMHJYRGp3Vjd5dnEwTVRyY3M5eWFyNUVHdmxKdkRDTHk0bHlaaFFwMmJpVDYtY2RxZ2pGRXAyT1dZTF9GLWE2SHVoQ2VTQzBJeFFMTm5lUFV2Ry0xYjl3T2VYTnZsalN4NGlaNGYzTmczenVRTV9ud296QzRnUTNra3hwR1lUUFM2Z21kTUFiWmV2VDIxOEFDV0FkZ1JraFdlRkFvMDgwYklFYkdPQnNHeXZnaFhVT1V6S1JiTjRnbFE4WWkzS19LamozWldRUFJCb21ySXpBUTVVcnNqbWdrLVNCQ29VQ1BpV1dBR0hBZEh0b0I",
-          "headline": "BR-364 fica interditada após acidente envolvendo carro e caminhão.",
-          "date": "2026-07-29T11:36:04.395153+00:00"
-        }
-      ],
-      "sourceCount": 1,
-      "dedupedFrom": 1,
-      "duplicatePolicy": "Noticias publicas da mesma situacao rodoviaria ou da mesma matéria sao consolidadas em um unico evento."
-    },
-    {
       "event_id": "59eaaaf64284cf966e1053c3",
       "stable_event_id": "59eaaaf64284cf966e1053c3",
       "observation_hash": "e9fd3a3df87475e81bc51546",
@@ -33583,25 +33583,25 @@
   ],
   "windows": {
     "7": {
-      "events": 119,
+      "events": 121,
       "avgRisk": 48,
       "maxRisk": 84,
       "rainChance": 0,
       "byType": {
         "climate": 94,
-        "road": 25
+        "road": 27
       },
       "byRegion": {
-        "Sudeste": 30,
+        "Sudeste": 31,
         "Nordeste": 29,
         "Sul": 25,
         "Norte": 16,
         "Centro-Oeste": 13,
-        "Sem região": 6
+        "Sem região": 7
       },
       "bySeverity": {
         "Moderado": 72,
-        "Alto": 32,
+        "Alto": 34,
         "Baixo": 11,
         "Crítico": 4
       },
@@ -33639,41 +33639,35 @@
         {
           "date": "2026-12-17",
           "avgRisk": 44,
-          "events": 84,
+          "events": 86,
           "maxRisk": 84
         }
       ]
     },
     "30": {
-      "events": 188,
-      "avgRisk": 56,
+      "events": 185,
+      "avgRisk": 55,
       "maxRisk": 84,
       "rainChance": 0,
       "byType": {
         "climate": 95,
-        "road": 93
+        "road": 90
       },
       "byRegion": {
         "Sudeste": 52,
-        "Nordeste": 51,
-        "Sul": 45,
-        "Norte": 18,
+        "Nordeste": 49,
+        "Sul": 44,
+        "Norte": 17,
         "Centro-Oeste": 14,
-        "Sem região": 8
+        "Sem região": 9
       },
       "bySeverity": {
-        "Alto": 100,
+        "Alto": 97,
         "Moderado": 73,
         "Baixo": 11,
         "Crítico": 4
       },
       "dailyRisk": [
-        {
-          "date": "2026-11-17",
-          "avgRisk": 69,
-          "events": 5,
-          "maxRisk": 69
-        },
         {
           "date": "2026-11-18",
           "avgRisk": 69,
@@ -33797,30 +33791,30 @@
         {
           "date": "2026-12-17",
           "avgRisk": 44,
-          "events": 84,
+          "events": 86,
           "maxRisk": 84
         }
       ]
     },
     "90": {
-      "events": 511,
+      "events": 513,
       "avgRisk": 64,
       "maxRisk": 84,
       "rainChance": 0,
       "byType": {
-        "road": 416,
+        "road": 418,
         "climate": 95
       },
       "byRegion": {
         "Nordeste": 167,
         "Sul": 139,
-        "Sudeste": 124,
+        "Sudeste": 125,
         "Norte": 33,
-        "Sem região": 26,
+        "Sem região": 27,
         "Centro-Oeste": 22
       },
       "bySeverity": {
-        "Alto": 423,
+        "Alto": 425,
         "Moderado": 73,
         "Baixo": 11,
         "Crítico": 4
@@ -34285,7 +34279,7 @@
         {
           "date": "2026-12-17",
           "avgRisk": 44,
-          "events": 84,
+          "events": 86,
           "maxRisk": 84
         }
       ]
