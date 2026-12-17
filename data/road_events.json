@@ -9,7 +9,7 @@
     "lat": -22.536,
     "lon": -55.725,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "Rio Dourados atinge estrutura de ponte e força bloqueio na BR-463 - Campo Grande News. Fontes consolidadas: Notícias públicas - Campo Grande News; Notícias públicas - MS em Foco. Localização aproximada pelo corredor monitorado.1 h. Rastreio: primeiro registro em 2026-12-17T22:23:00Z; ativo há 1.1 h.",
+    "description": "Rio Dourados atinge estrutura de ponte e força bloqueio na BR-463 - Campo Grande News. Fontes consolidadas: Notícias públicas - Campo Grande News; Notícias públicas - MS em Foco. Localização aproximada pelo corredor monitorado.1 h.1 h. Rastreio: primeiro registro em 2026-12-17T22:23:00Z; ativo há 1.1 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -42,12 +42,14 @@
     "newsFreshnessHours": 1.13,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-17T22:23:00Z",
-    "last_seen_at": "2026-12-17T23:30:42Z",
-    "active_duration_hours": 1.13,
+    "last_seen_at": "2026-12-17T23:31:19Z",
+    "active_duration_hours": 1.14,
     "active_duration_label": "1.1 h",
     "lifecycle_status": "active",
     "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "news_signature": "b909ed047382671d5354764d",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -59,7 +61,7 @@
     "lat": -21.762,
     "lon": -43.349,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "Ponte sobre Rio Brilhante será interditada nesta quinta-feira na BR-267 - JD1 Notícias. Fontes consolidadas: Notícias públicas - JD1 Notícias; Notícias públicas - Midiamax. Localização aproximada pelo corredor monitorado.9 h. Rastreio: primeiro registro em 2026-12-17T20:36:00Z; ativo há 2.9 h.",
+    "description": "Ponte sobre Rio Brilhante será interditada nesta quinta-feira na BR-267 - JD1 Notícias. Fontes consolidadas: Notícias públicas - JD1 Notícias; Notícias públicas - Midiamax. Localização aproximada pelo corredor monitorado.9 h.9 h. Rastreio: primeiro registro em 2026-12-17T20:36:00Z; ativo há 2.9 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -92,12 +94,14 @@
     "newsFreshnessHours": 2.91,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-17T20:36:00Z",
-    "last_seen_at": "2026-12-17T23:30:42Z",
-    "active_duration_hours": 2.91,
+    "last_seen_at": "2026-12-17T23:31:19Z",
+    "active_duration_hours": 2.92,
     "active_duration_label": "2.9 h",
     "lifecycle_status": "active",
     "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "news_signature": "2b2b941859cfc99d236fe176",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -109,7 +113,7 @@
     "lat": -19.916,
     "lon": -43.934,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "Acidente entre carreta e carro interdita Fernão Dias, em Perdões, MG. Fontes consolidadas: Notícias públicas - G1. Localização aproximada pelo corredor monitorado.7 h. Rastreio: primeiro registro em 2026-12-17T11:50:07Z; ativo há 11.7 h.",
+    "description": "Acidente entre carreta e carro interdita Fernão Dias, em Perdões, MG. Fontes consolidadas: Notícias públicas - G1. Localização aproximada pelo corredor monitorado.7 h.7 h. Rastreio: primeiro registro em 2026-12-17T11:50:07Z; ativo há 11.7 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -137,11 +141,14 @@
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-17T11:50:07Z",
     "last_seen_at": "2026-12-17T23:30:42Z",
-    "active_duration_hours": 11.68,
+    "active_duration_hours": 11.69,
     "active_duration_label": "11.7 h",
     "lifecycle_status": "active",
-    "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "tracker_reason": "unchanged_public_news_not_reconfirmed",
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "last_confirmed_at": "2026-12-17T23:30:42Z",
+    "news_signature": "f520204c7c536486755b2f96",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -153,7 +160,7 @@
     "lat": -9.665,
     "lon": -35.735,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "BR-101 será interditada hoje em Laguna, no Sul de SC. Fontes consolidadas: Notícias públicas - G1; Notícias públicas - Agora Laguna; Notícias públicas - CLICSC; Notícias públicas - Ligado no Sul; Notícias públicas - ND Mais. Localização aproximada pelo corredor monitorado.7 h. Rastreio: primeiro registro em 2026-12-17T11:49:09Z; ativo há 11.7 h.",
+    "description": "BR-101 será interditada hoje em Laguna, no Sul de SC. Fontes consolidadas: Notícias públicas - G1; Notícias públicas - Agora Laguna; Notícias públicas - CLICSC; Notícias públicas - Ligado no Sul; Notícias públicas - ND Mais. Localização aproximada pelo corredor monitorado.7 h.7 h. Rastreio: primeiro registro em 2026-12-17T11:49:09Z; ativo há 11.7 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -204,12 +211,14 @@
     "newsFreshnessHours": 11.69,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-17T11:49:09Z",
-    "last_seen_at": "2026-12-17T23:30:42Z",
-    "active_duration_hours": 11.69,
+    "last_seen_at": "2026-12-17T23:31:19Z",
+    "active_duration_hours": 11.7,
     "active_duration_label": "11.7 h",
     "lifecycle_status": "active",
     "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "news_signature": "1bbec41bec5acf77e8a71056",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -226,7 +235,7 @@
     "state": "BA",
     "region": "Nordeste",
     "eventType": "Interdição planejada por notícia pública",
-    "description": "Acidente com caminhão-tanque e van mantém BR-116 totalmente interditada em Teófilo Otoni nesta quinta-feira (17) - radioeducadoramg.com.br. Período informado: 2026-12-17T03:00:00Z até 2026-12-18T02:59:59Z. Fontes consolidadas: Notícias públicas - radioeducadoramg.com.br. Localização aproximada pelo corredor monitorado.5 h. Rastreio: primeiro registro em 2026-12-17T03:00:00Z; ativo há 20.5 h.",
+    "description": "Acidente com caminhão-tanque e van mantém BR-116 totalmente interditada em Teófilo Otoni nesta quinta-feira (17) - radioeducadoramg.com.br. Período informado: 2026-12-17T03:00:00Z até 2026-12-18T02:59:59Z. Fontes consolidadas: Notícias públicas - radioeducadoramg.com.br. Localização aproximada pelo corredor monitorado.5 h.5 h. Rastreio: primeiro registro em 2026-12-17T03:00:00Z; ativo há 20.5 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -256,8 +265,11 @@
     "newsFreshnessRule": "Evento preservado porque a notícia informa período de interdição ainda vigente.",
     "first_seen_at": "2026-12-17T03:00:00Z",
     "last_seen_at": "2026-12-17T23:30:42Z",
-    "active_duration_hours": 20.51,
+    "active_duration_hours": 20.52,
     "active_duration_label": "20.5 h",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "last_confirmed_at": "2026-12-17T23:30:42Z",
+    "news_signature": "0edac86647688559910b827a",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   }
 ]
