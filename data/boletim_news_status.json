@@ -1,47 +1,12 @@
 {
-  "updatedAt": "2026-12-17T15:43:35Z",
+  "updatedAt": "2026-12-17T20:01:49Z",
   "queries": 6,
-  "newItemsBeforeMerge": 69,
+  "newItemsBeforeMerge": 58,
   "savedRoadNewsReused": 4,
   "storedItems": 220,
-  "rejectedAsIrrelevant": 43,
-  "removedPreviouslyStoredIrrelevant": 0,
+  "rejectedAsIrrelevant": 36,
+  "removedPreviouslyStoredIrrelevant": 1,
   "rejectedSample": [
-    {
-      "category": "road",
-      "title": "Comunicado: Interdição temporária da estrada municipal entre o Socal e o Quilombo do Peropava - Prefeitura de Registro",
-      "reason": "not_operationally_relevant"
-    },
-    {
-      "category": "road",
-      "title": "NOTA OFICIAL – INTERDIÇÃO TOTAL DE VIA - Prefeitura de Naviraí",
-      "reason": "not_operationally_relevant"
-    },
-    {
-      "category": "road",
-      "title": "DNIT alerta para interdição total da BR-494/MG, em Carmo da Mata, a partir desta quarta-feira (16) - www.gov.br",
-      "reason": "not_operationally_relevant"
-    },
-    {
-      "category": "road",
-      "title": "Força-tarefa da Motiva Pantanal atua na recuperação de trechos da BR-163/MS afetados pelas chuvas - Motiva Rodovias",
-      "reason": "not_operationally_relevant"
-    },
-    {
-      "category": "road",
-      "title": "Motociclista morre após batida com carro e barreira de concreto na Rodovia Armando Salles Oliveira em Pitangueiras, SP - G1",
-      "reason": "not_operationally_relevant"
-    },
-    {
-      "category": "road",
-      "title": "Colisão deixa feridos na Rodovia Candido Portinari em Pedregulho, SP - G1",
-      "reason": "not_operationally_relevant"
-    },
-    {
-      "category": "road",
-      "title": "Motorista invade pista contrária, bate em carro e deixa dois feridos graves em Salto - G1",
-      "reason": "not_operationally_relevant"
-    },
     {
       "category": "road",
       "title": "Mototaxista morre após colidir em carreta e ser atropelado pelo veículo - O TEMPO Betim",
@@ -65,6 +30,11 @@
     {
       "category": "road",
       "title": "Criança morre após carreta conduzida pelo pai tombar com as rodas para cima na BR-153 em SC - G1",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "road",
+      "title": "Você viu? Acidente em Juiz de Fora, cachorro Pablo e obra de Picasso furtada - G1",
       "reason": "not_operationally_relevant"
     },
     {
@@ -119,19 +89,55 @@
     },
     {
       "category": "mobilization",
-      "title": "Greve de ônibus em BH: Justiça exige 60% da operação - Correio do Povo Penedo",
+      "title": "Passagem a R$ 6, ônibus lotados e pagamentos atrasados: entenda a crise no transporte público de Juiz de Fora - G1",
       "reason": "not_operationally_relevant"
     },
     {
       "category": "mobilization",
-      "title": "Passagem a R$ 6, ônibus lotados e pagamentos atrasados: entenda a crise no transporte público de Juiz de Fora - G1",
+      "title": "Você viu? Maquinista preso por 20 horas, alerta máximo por chuva e paralisação de ônibus - G1",
       "reason": "not_operationally_relevant"
     },
     {
       "category": "mobilization",
       "title": "Estações amanhecem abertas em BH após Justiça do Trabalho determinar que 60% dos ônibus circulem - BHAZ",
       "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "mobilization",
+      "title": "Greve de ônibus em BH: veja as estações que funcionam normalmente nesta quarta - Rádio Itatiaia",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "mobilization",
+      "title": "Greve de ônibus em BH: motoristas planejam manter paralisação nesta terça (15) a partir das 4h - Rádio Itatiaia",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "mobilization",
+      "title": "Greve de ônibus em BH afeta 5 estações e motorista acusa PM de agressão - Espaço do Povo",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "security",
+      "title": "Pelotas: MPRS denuncia quatro PMs à Justiça Militar por tortura contra viúva de agricultor morto em operação policial - Ministério Público - RS",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "security",
+      "title": "Operação da Polícia de SP realiza bloqueio de até R$ 46 milhões e sequestro de 59 imóveis por fraudes na compra de medicamentos - agenciasp.sp.gov.br",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "security",
+      "title": "Motocicleta com registro de roubo em Manaus é recuperada durante operação policial em Monte Alegre - G1",
+      "reason": "not_operationally_relevant"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "category": "road",
+      "query": "(rodovia OR estrada OR pista OR BR) (acidente OR interdição OR interditada OR bloqueio OR bloqueada OR obras OR deslizamento OR erosão) when:7d",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ]
 }
