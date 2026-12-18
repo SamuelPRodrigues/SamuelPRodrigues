@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-18T08:53:04Z",
+  "updatedAt": "2026-12-18T15:26:59Z",
   "queries": 6,
-  "newItemsBeforeMerge": 53,
-  "savedRoadNewsReused": 2,
+  "newItemsBeforeMerge": 65,
+  "savedRoadNewsReused": 1,
   "storedItems": 220,
-  "rejectedAsIrrelevant": 39,
+  "rejectedAsIrrelevant": 44,
   "removedPreviouslyStoredIrrelevant": 0,
   "rejectedSample": [
     {
@@ -24,17 +24,32 @@
     },
     {
       "category": "road",
+      "title": "Motociclista morre após batida com carro e barreira de concreto na Rodovia Armando Salles Oliveira em Pitangueiras, SP - G1",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "road",
+      "title": "DNIT alerta para interdição na BR-101/SE, em Rosário do Catete - www.gov.br",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "road",
       "title": "Força-tarefa da Motiva Pantanal atua na recuperação de trechos da BR-163/MS afetados pelas chuvas - Motiva Rodovias",
       "reason": "not_operationally_relevant"
     },
     {
       "category": "road",
-      "title": "Colisão deixa feridos na Rodovia Candido Portinari em Pedregulho, SP - G1",
+      "title": "Vídeo mostra motociclista e garupa caindo na BR-153 após batida contra caminhonete no interior de SP - G1",
       "reason": "not_operationally_relevant"
     },
     {
       "category": "road",
-      "title": "Motociclista morre após batida com carro e barreira de concreto na Rodovia Armando Salles Oliveira em Pitangueiras, SP - G1",
+      "title": "Motorista fica ferido após carro invadir contramão e bater em caminhão na BR-116 - G1",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "road",
+      "title": "Criança morre após carreta conduzida pelo pai tombar com as rodas para cima na BR-153 em SC - G1",
       "reason": "not_operationally_relevant"
     },
     {
@@ -49,17 +64,17 @@
     },
     {
       "category": "weather_news",
-      "title": "Chuva forte transborda córrego e alaga o Centro de São Carlos - G1",
-      "reason": "not_operationally_relevant"
-    },
-    {
-      "category": "weather_news",
       "title": "Duas mulheres morrem em enxurrada em São Paulo - Agência Brasil",
       "reason": "not_operationally_relevant"
     },
     {
       "category": "weather_news",
       "title": "TEMPORAL EM SP | A chuva que atinge São Paulo nesta quarta-feira, 16, provocou o transbordamento do Rio Tietê, paralisou a Linha 7 - Rubi de trem, alagou mais de 50 vias e deixou c",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "weather_news",
+      "title": "Chuva forte transborda córrego e alaga o Centro de São Carlos - G1",
       "reason": "not_operationally_relevant"
     },
     {
@@ -89,7 +104,7 @@
     },
     {
       "category": "mobilization",
-      "title": "Paralisação dos motoristas de ônibus, prevista para esta segunda-feira, é cancelada; entenda o motivo - BHAZ",
+      "title": "Sem acordo salarial, motoristas de ônibus de Belo Horizonte marcam greve geral para a próxima segunda-feira (14) - Diário do Comércio",
       "reason": "not_operationally_relevant"
     },
     {
@@ -104,40 +119,19 @@
     },
     {
       "category": "mobilization",
+      "title": "Paralisação de motoristas de ônibus prejudica volta para casa em BH nesta terça; prefeitura vai reduzir subsídio pago às empresas - G1",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "mobilization",
+      "title": "Crise no transporte público de Juiz de Fora completa uma semana, e moradores temem perder o emprego - G1",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "mobilization",
       "title": "Você viu? Maquinista preso por 20 horas, alerta máximo por chuva e paralisação de ônibus - G1",
-      "reason": "not_operationally_relevant"
-    },
-    {
-      "category": "mobilization",
-      "title": "Sem acordo salarial, motoristas de ônibus de Belo Horizonte marcam greve geral para a próxima segunda-feira (14) - Diário do Comércio",
-      "reason": "not_operationally_relevant"
-    },
-    {
-      "category": "mobilization",
-      "title": "Greve de ônibus em BH: motoristas planejam manter paralisação nesta terça (15) a partir das 4h - Rádio Itatiaia",
-      "reason": "not_operationally_relevant"
-    },
-    {
-      "category": "mobilization",
-      "title": "Greve de ônibus em BH afeta 5 estações e motorista acusa PM de agressão - Espaço do Povo",
-      "reason": "not_operationally_relevant"
-    },
-    {
-      "category": "security",
-      "title": "Pelotas: MPRS denuncia quatro PMs à Justiça Militar por tortura contra viúva de agricultor morto em operação policial - Ministério Público - RS",
-      "reason": "not_operationally_relevant"
-    },
-    {
-      "category": "security",
-      "title": "Motocicleta com registro de roubo em Manaus é recuperada durante operação policial em Monte Alegre - G1",
       "reason": "not_operationally_relevant"
     }
   ],
-  "errors": [
-    {
-      "category": "road",
-      "query": "(BR-101 OR BR-116 OR BR-040 OR BR-381 OR BR-153 OR BR-163 OR BR-262 OR BR-277 OR BR-364) (acidente OR interdição OR bloqueio OR obras) when:7d",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "errors": []
 }
