@@ -9,7 +9,7 @@
     "lat": -22.536,
     "lon": -55.725,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "Rio Dourados atinge estrutura de ponte e força bloqueio na BR-463 - Campo Grande News. Fontes consolidadas: Notícias públicas - Campo Grande News; Notícias públicas - MS em Foco. Localização aproximada pelo corredor monitorado.5 h. Rastreio: primeiro registro em 2026-12-17T22:23:00Z; ativo há 10.5 h.",
+    "description": "Rio Dourados atinge estrutura de ponte e força bloqueio na BR-463 - Campo Grande News. Fontes consolidadas: Notícias públicas - Campo Grande News; Notícias públicas - MS em Foco. Localização aproximada pelo corredor monitorado.5 h.5 h. Rastreio: primeiro registro em 2026-12-17T22:23:00Z; ativo há 10.5 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -43,11 +43,14 @@
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-17T22:23:00Z",
     "last_seen_at": "2026-12-18T08:52:36Z",
-    "active_duration_hours": 10.49,
+    "active_duration_hours": 10.5,
     "active_duration_label": "10.5 h",
     "lifecycle_status": "active",
-    "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "tracker_reason": "unchanged_public_news_not_reconfirmed",
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "last_confirmed_at": "2026-12-18T08:52:36Z",
+    "news_signature": "b909ed047382671d5354764d",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -59,7 +62,7 @@
     "lat": -19.916,
     "lon": -43.934,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "BR-494 é totalmente interditada em MG; desvio chega a 83,5 km - O Tempo. Fontes consolidadas: Notícias públicas - O Tempo. Localização aproximada pelo corredor monitorado.3 h. Rastreio: primeiro registro em 2026-12-18T02:33:40Z; ativo há 6.3 h.",
+    "description": "BR-494 é totalmente interditada em MG; desvio chega a 83,5 km - O Tempo. Fontes consolidadas: Notícias públicas - O Tempo. Localização aproximada pelo corredor monitorado.3 h.3 h. Rastreio: primeiro registro em 2026-12-18T02:33:40Z; ativo há 6.3 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -86,11 +89,13 @@
     "newsFreshnessHours": 6.32,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-18T02:33:40Z",
-    "last_seen_at": "2026-12-18T08:52:36Z",
+    "last_seen_at": "2026-12-18T08:53:09Z",
     "active_duration_hours": 6.32,
     "active_duration_label": "6.3 h",
     "lifecycle_status": "active",
     "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "news_signature": "bab73a6b4eeaf492c7adfef3",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   }
 ]
