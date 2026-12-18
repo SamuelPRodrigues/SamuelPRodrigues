@@ -48,12 +48,14 @@
     "newsFreshnessHours": 0.07,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-18T23:25:25Z",
-    "last_seen_at": "2026-12-18T23:29:35Z",
+    "last_seen_at": "2026-12-18T23:29:53Z",
     "active_duration_hours": 0.07,
     "active_duration_label": "4 min",
     "lifecycle_status": "active",
     "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "news_signature": "dff954eb3524f7c8c9068243",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -65,7 +67,7 @@
     "lat": -12.266,
     "lon": -38.966,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "BR-116 será interditada para passagem de carga excedente em São José dos Pinhais; saiba quando - Banda B. Fontes consolidadas: Notícias públicas - Banda B. Localização aproximada pelo corredor monitorado.2 h. Rastreio: primeiro registro em 2026-12-18T19:18:00Z; ativo há 4.2 h.",
+    "description": "BR-116 será interditada para passagem de carga excedente em São José dos Pinhais; saiba quando - Banda B. Fontes consolidadas: Notícias públicas - Banda B. Localização aproximada pelo corredor monitorado.2 h.2 h. Rastreio: primeiro registro em 2026-12-18T19:18:00Z; ativo há 4.2 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -93,11 +95,14 @@
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-18T19:18:00Z",
     "last_seen_at": "2026-12-18T23:29:35Z",
-    "active_duration_hours": 4.19,
+    "active_duration_hours": 4.2,
     "active_duration_label": "4.2 h",
     "lifecycle_status": "active",
-    "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "tracker_reason": "unchanged_public_news_not_reconfirmed",
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "last_confirmed_at": "2026-12-18T23:29:35Z",
+    "news_signature": "823de677ec9cb1258dbb4b1e",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -109,7 +114,7 @@
     "lat": -31.765,
     "lon": -52.337,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "BR-392 é totalmente bloqueada após colisão entre carro e caminhão no sul do Estado; um óbito foi confirmado - GZH. Fontes consolidadas: Notícias públicas - GZH. Localização aproximada pelo corredor monitorado.4 h. Rastreio: primeiro registro em 2026-12-18T19:07:52Z; ativo há 4.4 h.",
+    "description": "BR-392 é totalmente bloqueada após colisão entre carro e caminhão no sul do Estado; um óbito foi confirmado - GZH. Fontes consolidadas: Notícias públicas - GZH. Localização aproximada pelo corredor monitorado.4 h.4 h. Rastreio: primeiro registro em 2026-12-18T19:07:52Z; ativo há 4.4 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -136,12 +141,14 @@
     "newsFreshnessHours": 4.36,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-18T19:07:52Z",
-    "last_seen_at": "2026-12-18T23:29:35Z",
-    "active_duration_hours": 4.36,
+    "last_seen_at": "2026-12-18T23:29:53Z",
+    "active_duration_hours": 4.37,
     "active_duration_label": "4.4 h",
     "lifecycle_status": "active",
     "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "news_signature": "87cdd4fe74c0cd7f7027d996",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -153,7 +160,7 @@
     "lat": -15.601,
     "lon": -56.097,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "Com correnteza sobre o asfalto, BR-163 segue bloqueada entre Dourados e Caarapó - Dourados News. Fontes consolidadas: Notícias públicas - Dourados News; Notícias públicas - Fátima em Dia; Notícias públicas - Dourados Informa. Localização aproximada pelo corredor monitorado.3 h. Rastreio: primeiro registro em 2026-12-18T17:09:00Z; ativo há 6.3 h.",
+    "description": "Com correnteza sobre o asfalto, BR-163 segue bloqueada entre Dourados e Caarapó - Dourados News. Fontes consolidadas: Notícias públicas - Dourados News; Notícias públicas - Fátima em Dia; Notícias públicas - Dourados Informa. Localização aproximada pelo corredor monitorado.3 h.3 h. Rastreio: primeiro registro em 2026-12-18T17:09:00Z; ativo há 6.3 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -198,12 +205,14 @@
     "newsFreshnessHours": 6.34,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-18T17:09:00Z",
-    "last_seen_at": "2026-12-18T23:29:35Z",
-    "active_duration_hours": 6.34,
+    "last_seen_at": "2026-12-18T23:29:53Z",
+    "active_duration_hours": 6.35,
     "active_duration_label": "6.3 h",
     "lifecycle_status": "active",
     "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "news_signature": "09a8f89d85bc845358575fdd",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -215,7 +224,7 @@
     "lat": -1.455,
     "lon": -48.49,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "Ponte da PA-287 está interditada: veja os desvios entre Redenção e Conceição do Araguaia - Belém.com.br. Fontes consolidadas: Notícias públicas - Belém.com.br. Localização aproximada pelo corredor monitorado.6 h. Rastreio: primeiro registro em 2026-12-18T13:56:31Z; ativo há 9.6 h.",
+    "description": "Ponte da PA-287 está interditada: veja os desvios entre Redenção e Conceição do Araguaia - Belém.com.br. Fontes consolidadas: Notícias públicas - Belém.com.br. Localização aproximada pelo corredor monitorado.6 h.6 h. Rastreio: primeiro registro em 2026-12-18T13:56:31Z; ativo há 9.6 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -243,12 +252,15 @@
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-18T13:56:31Z",
     "last_seen_at": "2026-12-18T23:29:35Z",
-    "active_duration_hours": 9.55,
+    "active_duration_hours": 9.56,
     "active_duration_label": "9.6 h",
     "lifecycle_status": "active",
-    "tracker_reason": "seen_in_current_feed",
+    "tracker_reason": "unchanged_public_news_not_reconfirmed",
     "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
-    "detectedRoad": "PA-287"
+    "detectedRoad": "PA-287",
+    "last_confirmed_at": "2026-12-18T23:29:35Z",
+    "news_signature": "014b5fefcf7c9859ed0b9c2b",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -265,7 +277,7 @@
     "state": "BA",
     "region": "Nordeste",
     "eventType": "Interdição planejada por notícia pública",
-    "description": "BR-116: Serra da Rio-Teresópolis ficará totalmente interditada por quatro horas na segunda-feira - O Diário de Teresópolis. Período informado: 2026-12-18T17:27:51Z até fim não identificado. Fontes consolidadas: Notícias públicas - O Diário de Teresópolis. Localização aproximada pelo corredor monitorado.0 h. Rastreio: primeiro registro em 2026-12-18T17:27:51Z; ativo há 6.0 h.",
+    "description": "BR-116: Serra da Rio-Teresópolis ficará totalmente interditada por quatro horas na segunda-feira - O Diário de Teresópolis. Período informado: 2026-12-18T17:27:51Z até fim não identificado. Fontes consolidadas: Notícias públicas - O Diário de Teresópolis. Localização aproximada pelo corredor monitorado.0 h.0 h. Rastreio: primeiro registro em 2026-12-18T17:27:51Z; ativo há 6.0 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -295,9 +307,11 @@
     "newsFreshnessHours": 6.03,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-18T17:27:51Z",
-    "last_seen_at": "2026-12-18T23:29:35Z",
+    "last_seen_at": "2026-12-18T23:29:53Z",
     "active_duration_hours": 6.03,
     "active_duration_label": "6.0 h",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "news_signature": "b9b09a4a22af6c37f5e7068c",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   }
 ]
