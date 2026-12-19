@@ -1,42 +1,137 @@
 {
-  "updatedAt": "2026-12-19T14:32:17Z",
+  "updatedAt": "2026-12-19T18:44:02Z",
   "queries": 6,
-  "newItemsBeforeMerge": 4,
-  "savedRoadNewsReused": 4,
+  "newItemsBeforeMerge": 73,
+  "savedRoadNewsReused": 5,
   "storedItems": 220,
-  "rejectedAsIrrelevant": 0,
+  "rejectedAsIrrelevant": 40,
   "removedPreviouslyStoredIrrelevant": 0,
-  "rejectedSample": [],
-  "errors": [
+  "rejectedSample": [
     {
       "category": "road",
-      "query": "(rodovia OR estrada OR pista OR BR) (acidente OR interdição OR interditada OR bloqueio OR bloqueada OR obras OR deslizamento OR erosão) when:7d",
-      "error": "HTTP Error 503: Service Unavailable"
+      "title": "NOTA OFICIAL – INTERDIÇÃO TOTAL DE VIA - Prefeitura de Naviraí",
+      "reason": "not_operationally_relevant"
     },
     {
       "category": "road",
-      "query": "(BR-101 OR BR-116 OR BR-040 OR BR-381 OR BR-153 OR BR-163 OR BR-262 OR BR-277 OR BR-364) (acidente OR interdição OR bloqueio OR obras) when:7d",
-      "error": "HTTP Error 503: Service Unavailable"
+      "title": "DNIT alerta para interdição total da BR-494/MG, em Carmo da Mata, a partir desta quarta-feira (16) - www.gov.br",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "road",
+      "title": "Colisão deixa feridos na Rodovia Candido Portinari em Pedregulho, SP - G1",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "road",
+      "title": "Vídeo mostra motociclista e garupa caindo na BR-153 após batida contra caminhonete no interior de SP - G1",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "road",
+      "title": "Ônibus com 31 passageiros bate em carreta parada após incêndio na BR-364 em MT e deixa duas pessoas feridas - G1",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "road",
+      "title": "Criança morre após carreta conduzida pelo pai tombar com as rodas para cima na BR-153 em SC - G1",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "road",
+      "title": "Motorista fica ferido após carro invadir contramão e bater em caminhão na BR-116 - G1",
+      "reason": "not_operationally_relevant"
     },
     {
       "category": "weather_news",
-      "query": "(chuva forte OR temporal OR alagamento OR inundação OR deslizamento OR enxurrada) (rodovia OR estrada OR trânsito OR cidade OR rota) when:7d",
-      "error": "HTTP Error 429: Too Many Requests"
+      "title": "Chuva forte atinge São Paulo e deixa cidade em atenção; veja imagens - CNN Brasil",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "weather_news",
+      "title": "Chuva forte transborda córrego e alaga o Centro de São Carlos - G1",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "weather_news",
+      "title": "Duas mulheres morrem em enxurrada em São Paulo - Agência Brasil",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "weather_news",
+      "title": "TEMPORAL EM SP | A chuva que atinge São Paulo nesta quarta-feira, 16, provocou o transbordamento do Rio Tietê, paralisou a Linha 7 - Rubi de trem, alagou mais de 50 vias e deixou c",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "weather_news",
+      "title": "São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas - Agência Brasil",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "weather_news",
+      "title": "Ruas viram rios e carros ficam submersos após temporal em SP; enxurrada arrasta veículo - G1",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "weather_news",
+      "title": "VÍDEO: Enxurrada arrasta carros durante forte chuva em Jaú (SP) - G1",
+      "reason": "not_operationally_relevant"
     },
     {
       "category": "mobilization",
-      "query": "(caminhoneiros OR transporte OR carga) (greve OR paralisação OR manifestação OR bloqueio) (rodovia OR estrada OR via OR acesso) when:14d",
-      "error": "HTTP Error 503: Service Unavailable"
+      "title": "Trabalhadores do transporte público da Grande Florianópolis voltam a paralisar atividades após falta de acordo sobre escala 5x2 - G1",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "mobilization",
+      "title": "Após falhas, governo de SP anuncia intervenção em duas linhas de trem | Radioagência Nacional - Agência Brasil",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "mobilization",
+      "title": "Justiça estabelece circulação de 60% dos ônibus durante greve em BH - UOL Notícias",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "mobilization",
+      "title": "Sem acordo salarial, motoristas de ônibus de Belo Horizonte marcam greve geral para a próxima segunda-feira (14) - Diário do Comércio",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "mobilization",
+      "title": "Greve de ônibus em BH: veja as estações que funcionam normalmente nesta quarta - Rádio Itatiaia",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "mobilization",
+      "title": "Greve de ônibus em BH: motoristas planejam manter paralisação nesta terça (15) a partir das 4h - Rádio Itatiaia",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "mobilization",
+      "title": "Greve de ônibus em BH provoca caos no Barreiro e deixa trabalhadores horas na rua - Rádio Itatiaia",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "mobilization",
+      "title": "Greve de ônibus em BH continua nesta terça (15)? Tudo que sabemos sobre o caso - Rádio Itatiaia",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "mobilization",
+      "title": "Passagem a R$ 6, ônibus lotados e pagamentos atrasados: entenda a crise no transporte público de Juiz de Fora - G1",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "mobilization",
+      "title": "Crise no transporte público de Juiz de Fora completa uma semana, e moradores temem perder o emprego - G1",
+      "reason": "not_operationally_relevant"
     },
     {
       "category": "security",
-      "query": "(operação policial OR bloqueio policial OR fiscalização OR apreensão) (rodovia OR estrada OR BR OR caminhão OR carga OR trânsito) when:7d",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "category": "operational",
-      "query": "(porto OR terminal OR acesso OR aeroporto OR balsa) (bloqueio OR interditado OR interdição OR restrição OR fila OR paralisação) when:14d",
-      "error": "HTTP Error 503: Service Unavailable"
+      "title": "Pelotas: MPRS denuncia quatro PMs à Justiça Militar por tortura contra viúva de agricultor morto em operação policial - Ministério Público - RS",
+      "reason": "not_operationally_relevant"
     }
-  ]
+  ],
+  "errors": []
 }
