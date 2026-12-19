@@ -9,7 +9,7 @@
     "lat": -25.428,
     "lon": -49.273,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "VÍDEO: BR-376 é interditada entre Fátima do Sul e Dourados após cheia do Rio Dourados - Midiamax. Fontes consolidadas: Notícias públicas - Midiamax; Notícias públicas - G1. Localização aproximada pelo corredor monitorado.1 h. Rastreio: primeiro registro em 2026-12-19T16:40:00Z; ativo há 2.1 h.",
+    "description": "VÍDEO: BR-376 é interditada entre Fátima do Sul e Dourados após cheia do Rio Dourados - Midiamax. Fontes consolidadas: Notícias públicas - Midiamax; Notícias públicas - G1. Localização aproximada pelo corredor monitorado.1 h.1 h. Rastreio: primeiro registro em 2026-12-19T16:40:00Z; ativo há 2.1 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -42,12 +42,14 @@
     "newsFreshnessHours": 2.06,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-19T16:40:00Z",
-    "last_seen_at": "2026-12-19T18:43:19Z",
+    "last_seen_at": "2026-12-19T18:43:39Z",
     "active_duration_hours": 2.06,
     "active_duration_label": "2.1 h",
     "lifecycle_status": "active",
     "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "news_signature": "76a74fcb8bc57bc405f6b6f8",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -59,7 +61,7 @@
     "lat": -9.416,
     "lon": -40.503,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "Ponte interditada na BR-235 afeta comércio e ameaça transporte de grãos no Tocantins - Gazeta do Cerrado. Fontes consolidadas: Notícias públicas - Gazeta do Cerrado. Localização aproximada pelo corredor monitorado.5 h. Rastreio: primeiro registro em 2026-12-19T13:10:24Z; ativo há 5.5 h.",
+    "description": "Ponte interditada na BR-235 afeta comércio e ameaça transporte de grãos no Tocantins - Gazeta do Cerrado. Fontes consolidadas: Notícias públicas - Gazeta do Cerrado. Localização aproximada pelo corredor monitorado.5 h.5 h. Rastreio: primeiro registro em 2026-12-19T13:10:24Z; ativo há 5.5 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -90,8 +92,11 @@
     "active_duration_hours": 5.55,
     "active_duration_label": "5.5 h",
     "lifecycle_status": "active",
-    "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "tracker_reason": "unchanged_public_news_not_reconfirmed",
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "last_confirmed_at": "2026-12-19T18:43:19Z",
+    "news_signature": "9ca1eaee7397f341c8bd111e",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -103,7 +108,7 @@
     "lat": -15.601,
     "lon": -56.097,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "Rio Dourados continua subindo e mantém BR-163 interditada entre Dourados e Caarapó - Dourados Informa. Fontes consolidadas: Notícias públicas - Dourados Informa. Localização aproximada pelo corredor monitorado.7 h. Rastreio: primeiro registro em 2026-12-19T12:03:00Z; ativo há 6.7 h.",
+    "description": "Rio Dourados continua subindo e mantém BR-163 interditada entre Dourados e Caarapó - Dourados Informa. Fontes consolidadas: Notícias públicas - Dourados Informa. Localização aproximada pelo corredor monitorado.7 h.7 h. Rastreio: primeiro registro em 2026-12-19T12:03:00Z; ativo há 6.7 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -131,11 +136,14 @@
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-19T12:03:00Z",
     "last_seen_at": "2026-12-19T18:43:19Z",
-    "active_duration_hours": 6.67,
+    "active_duration_hours": 6.68,
     "active_duration_label": "6.7 h",
     "lifecycle_status": "active",
-    "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "tracker_reason": "unchanged_public_news_not_reconfirmed",
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "last_confirmed_at": "2026-12-19T18:43:19Z",
+    "news_signature": "586d789c3c765755a3d093df",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -147,7 +155,7 @@
     "lat": -3.736,
     "lon": -38.653,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "Acidente com carreta na BR-020 deixa homem ferido e pista interditada no Taquari - Diário Goianiense. Fontes consolidadas: Notícias públicas - Diário Goianiense. Localização aproximada pelo corredor monitorado.7 h. Rastreio: primeiro registro em 2026-12-19T12:00:00Z; ativo há 6.7 h.",
+    "description": "Acidente com carreta na BR-020 deixa homem ferido e pista interditada no Taquari - Diário Goianiense. Fontes consolidadas: Notícias públicas - Diário Goianiense. Localização aproximada pelo corredor monitorado.7 h.7 h. Rastreio: primeiro registro em 2026-12-19T12:00:00Z; ativo há 6.7 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -175,11 +183,14 @@
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-19T12:00:00Z",
     "last_seen_at": "2026-12-19T18:43:19Z",
-    "active_duration_hours": 6.72,
+    "active_duration_hours": 6.73,
     "active_duration_label": "6.7 h",
     "lifecycle_status": "active",
-    "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "tracker_reason": "unchanged_public_news_not_reconfirmed",
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "last_confirmed_at": "2026-12-19T18:43:19Z",
+    "news_signature": "a61a2f4fcd67fb65bfd068e7",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -191,7 +202,7 @@
     "lat": -9.665,
     "lon": -35.735,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "Trecho da BR-101 estará interditado em Rosário do Catete neste sábado, 19 - sergipenoticias.com. Fontes consolidadas: Notícias públicas - sergipenoticias.com; Notícias públicas - Hora News; Notícias públicas - G1; Notícias públicas - A8 Sergipe; Notícias públicas - TVBV ONLINE. Localização aproximada pelo corredor monitorado.7 h. Rastreio: primeiro registro em 2026-12-19T11:59:52Z; ativo há 6.7 h.",
+    "description": "Trecho da BR-101 estará interditado em Rosário do Catete neste sábado, 19 - sergipenoticias.com. Fontes consolidadas: Notícias públicas - sergipenoticias.com; Notícias públicas - Hora News; Notícias públicas - G1; Notícias públicas - A8 Sergipe; Notícias públicas - TVBV ONLINE. Localização aproximada pelo corredor monitorado.7 h.7 h. Rastreio: primeiro registro em 2026-12-19T11:59:52Z; ativo há 6.7 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -242,11 +253,13 @@
     "newsFreshnessHours": 6.72,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-19T11:59:52Z",
-    "last_seen_at": "2026-12-19T18:43:19Z",
-    "active_duration_hours": 6.72,
+    "last_seen_at": "2026-12-19T18:43:39Z",
+    "active_duration_hours": 6.73,
     "active_duration_label": "6.7 h",
     "lifecycle_status": "active",
     "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "news_signature": "ffa62a8d7faa5d0a7745dcb8",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   }
 ]
