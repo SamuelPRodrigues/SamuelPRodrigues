@@ -9,7 +9,7 @@
     "lat": -9.665,
     "lon": -35.735,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "Atenção, motoristas! BR-101 será totalmente bloqueada em Rosário do Catete neste sábado - Hora News. Fontes consolidadas: Notícias públicas - Hora News; Notícias públicas - G1; Notícias públicas - Infonet; Notícias públicas - TVBV ONLINE. Localização aproximada pelo corredor monitorado.1 h. Rastreio: primeiro registro em 2026-12-18T23:25:25Z; ativo há 3.1 h.",
+    "description": "Atenção, motoristas! BR-101 será totalmente bloqueada em Rosário do Catete neste sábado - Hora News. Fontes consolidadas: Notícias públicas - Hora News; Notícias públicas - G1; Notícias públicas - Infonet; Notícias públicas - TVBV ONLINE. Localização aproximada pelo corredor monitorado.1 h.1 h. Rastreio: primeiro registro em 2026-12-18T23:25:25Z; ativo há 3.1 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -54,12 +54,14 @@
     "newsFreshnessHours": 3.11,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-18T23:25:25Z",
-    "last_seen_at": "2026-12-19T02:32:17Z",
-    "active_duration_hours": 3.11,
+    "last_seen_at": "2026-12-19T02:32:39Z",
+    "active_duration_hours": 3.12,
     "active_duration_label": "3.1 h",
     "lifecycle_status": "active",
     "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "news_signature": "cfc5b3c64f19cbd2a17adc5c",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -71,7 +73,7 @@
     "lat": -12.266,
     "lon": -38.966,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "Queda de barreira interdita parcialmente a Via Dutra, em Barra Mansa. Fontes consolidadas: Notícias públicas - G1; Notícias públicas - Banda B. Localização aproximada pelo corredor monitorado.2 h. Rastreio: primeiro registro em 2026-12-18T19:18:00Z; ativo há 7.2 h.",
+    "description": "Queda de barreira interdita parcialmente a Via Dutra, em Barra Mansa. Fontes consolidadas: Notícias públicas - G1; Notícias públicas - Banda B. Localização aproximada pelo corredor monitorado.2 h.2 h. Rastreio: primeiro registro em 2026-12-18T19:18:00Z; ativo há 7.2 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -104,12 +106,14 @@
     "newsFreshnessHours": 7.24,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-18T19:18:00Z",
-    "last_seen_at": "2026-12-19T02:32:17Z",
+    "last_seen_at": "2026-12-19T02:32:39Z",
     "active_duration_hours": 7.24,
     "active_duration_label": "7.2 h",
     "lifecycle_status": "active",
     "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "news_signature": "b79a44eed7898971373f6323",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -121,7 +125,7 @@
     "lat": -31.765,
     "lon": -52.337,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "BR-392 é totalmente bloqueada após colisão entre carro e caminhão no sul do Estado; um óbito foi confirmado - GZH. Fontes consolidadas: Notícias públicas - GZH. Localização aproximada pelo corredor monitorado.4 h. Rastreio: primeiro registro em 2026-12-18T19:07:52Z; ativo há 7.4 h.",
+    "description": "BR-392 é totalmente bloqueada após colisão entre carro e caminhão no sul do Estado; um óbito foi confirmado - GZH. Fontes consolidadas: Notícias públicas - GZH. Localização aproximada pelo corredor monitorado.4 h.4 h. Rastreio: primeiro registro em 2026-12-18T19:07:52Z; ativo há 7.4 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -152,8 +156,11 @@
     "active_duration_hours": 7.41,
     "active_duration_label": "7.4 h",
     "lifecycle_status": "active",
-    "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "tracker_reason": "unchanged_public_news_not_reconfirmed",
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "last_confirmed_at": "2026-12-19T02:32:17Z",
+    "news_signature": "87cdd4fe74c0cd7f7027d996",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -165,7 +172,7 @@
     "lat": -15.601,
     "lon": -56.097,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "Com correnteza sobre o asfalto, BR-163 segue bloqueada entre Dourados e Caarapó - Dourados News. Fontes consolidadas: Notícias públicas - Dourados News; Notícias públicas - Fátima em Dia; Notícias públicas - Dourados Informa. Localização aproximada pelo corredor monitorado.4 h. Rastreio: primeiro registro em 2026-12-18T17:09:00Z; ativo há 9.4 h.",
+    "description": "Com correnteza sobre o asfalto, BR-163 segue bloqueada entre Dourados e Caarapó - Dourados News. Fontes consolidadas: Notícias públicas - Dourados News; Notícias públicas - Fátima em Dia; Notícias públicas - Dourados Informa. Localização aproximada pelo corredor monitorado.4 h.4 h. Rastreio: primeiro registro em 2026-12-18T17:09:00Z; ativo há 9.4 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -214,8 +221,11 @@
     "active_duration_hours": 9.39,
     "active_duration_label": "9.4 h",
     "lifecycle_status": "active",
-    "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "tracker_reason": "unchanged_public_news_not_reconfirmed",
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "last_confirmed_at": "2026-12-19T02:32:17Z",
+    "news_signature": "09a8f89d85bc845358575fdd",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -232,7 +242,7 @@
     "state": "BA",
     "region": "Nordeste",
     "eventType": "Interdição planejada por notícia pública",
-    "description": "BR-116: Serra da Rio-Teresópolis ficará totalmente interditada por quatro horas na segunda-feira - O Diário de Teresópolis. Período informado: 2026-12-18T17:27:51Z até fim não identificado. Fontes consolidadas: Notícias públicas - O Diário de Teresópolis. Localização aproximada pelo corredor monitorado.1 h. Rastreio: primeiro registro em 2026-12-18T17:27:51Z; ativo há 9.1 h.",
+    "description": "BR-116: Serra da Rio-Teresópolis ficará totalmente interditada por quatro horas na segunda-feira - O Diário de Teresópolis. Período informado: 2026-12-18T17:27:51Z até fim não identificado. Fontes consolidadas: Notícias públicas - O Diário de Teresópolis. Localização aproximada pelo corredor monitorado.1 h.1 h. Rastreio: primeiro registro em 2026-12-18T17:27:51Z; ativo há 9.1 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -245,7 +255,7 @@
     "plannedEndAt": "",
     "plannedWindowRule": "Sem período explícito; vale a regra de frescor da notícia.",
     "lifecycle_status": "active",
-    "tracker_reason": "seen_in_current_feed",
+    "tracker_reason": "unchanged_public_news_not_reconfirmed",
     "updatedAt": "2026-12-19T02:31:02Z",
     "sources": [
       {
@@ -263,8 +273,11 @@
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-18T17:27:51Z",
     "last_seen_at": "2026-12-19T02:32:17Z",
-    "active_duration_hours": 9.07,
+    "active_duration_hours": 9.08,
     "active_duration_label": "9.1 h",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "last_confirmed_at": "2026-12-19T02:32:17Z",
+    "news_signature": "b9b09a4a22af6c37f5e7068c",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   }
 ]
