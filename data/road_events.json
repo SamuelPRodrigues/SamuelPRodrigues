@@ -14,7 +14,7 @@
     "state": "BA",
     "region": "Nordeste",
     "eventType": "Interdição planejada por notícia pública",
-    "description": "BR-116: Serra da Rio-Teresópolis ficará totalmente interditada por quatro horas na segunda-feira - O Diário de Teresópolis. Período informado: 2026-12-20T18:30:48Z até fim não identificado. Fontes consolidadas: Notícias públicas - O Diário de Teresópolis. Localização aproximada pelo corredor monitorado.1 dias. Rastreio: primeiro registro em 2026-12-18T17:27:51Z; ativo há 2.1 dias.",
+    "description": "BR-116: Serra da Rio-Teresópolis ficará totalmente interditada por quatro horas na segunda-feira - O Diário de Teresópolis. Período informado: 2026-12-20T18:30:48Z até fim não identificado. Fontes consolidadas: Notícias públicas - O Diário de Teresópolis. Localização aproximada pelo corredor monitorado.1 dias.1 dias. Rastreio: primeiro registro em 2026-12-18T17:27:51Z; ativo há 2.1 dias.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -44,9 +44,11 @@
     "newsFreshnessHours": 1.13,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-18T17:27:51Z",
-    "last_seen_at": "2026-12-20T19:38:18Z",
-    "active_duration_hours": 50.17,
+    "last_seen_at": "2026-12-20T19:38:37Z",
+    "active_duration_hours": 50.18,
     "active_duration_label": "2.1 dias",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "news_signature": "6af251dfc97e91411d482cda",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   }
 ]
