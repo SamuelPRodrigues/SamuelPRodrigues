@@ -9,7 +9,7 @@
     "lat": -22.906,
     "lon": -43.172,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "RJ-127 é totalmente interditada após deslizamento de bloco de pedra em Paracambi. Fontes consolidadas: Notícias públicas - G1. Localização aproximada pelo corredor monitorado.4 h. Rastreio: primeiro registro em 2026-12-20T13:20:15Z; ativo há 9.4 h.",
+    "description": "RJ-127 é totalmente interditada após deslizamento de bloco de pedra em Paracambi. Fontes consolidadas: Notícias públicas - G1. Localização aproximada pelo corredor monitorado.4 h.4 h. Rastreio: primeiro registro em 2026-12-20T13:20:15Z; ativo há 9.4 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -36,13 +36,15 @@
     "newsFreshnessHours": 9.44,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-20T13:20:15Z",
-    "last_seen_at": "2026-12-20T22:46:23Z",
+    "last_seen_at": "2026-12-20T22:46:42Z",
     "active_duration_hours": 9.44,
     "active_duration_label": "9.4 h",
     "lifecycle_status": "active",
     "tracker_reason": "seen_in_current_feed",
     "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
-    "detectedRoad": "RJ-127"
+    "detectedRoad": "RJ-127",
+    "news_signature": "915752c2b085755cd6c2a5c7",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -59,7 +61,7 @@
     "state": "BA",
     "region": "Nordeste",
     "eventType": "Interdição planejada por notícia pública",
-    "description": "BR-116: Serra da Rio-Teresópolis ficará totalmente interditada por quatro horas na segunda-feira - O Diário de Teresópolis. Período informado: 2026-12-20T21:30:09Z até fim não identificado. Fontes consolidadas: Notícias públicas - O Diário de Teresópolis. Localização aproximada pelo corredor monitorado.2 dias. Rastreio: primeiro registro em 2026-12-18T17:27:51Z; ativo há 2.2 dias.",
+    "description": "BR-116: Serra da Rio-Teresópolis ficará totalmente interditada por quatro horas na segunda-feira - O Diário de Teresópolis. Período informado: 2026-12-20T21:30:09Z até fim não identificado. Fontes consolidadas: Notícias públicas - O Diário de Teresópolis. Localização aproximada pelo corredor monitorado.2 dias.2 dias. Rastreio: primeiro registro em 2026-12-18T17:27:51Z; ativo há 2.2 dias.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -89,9 +91,11 @@
     "newsFreshnessHours": 1.27,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-18T17:27:51Z",
-    "last_seen_at": "2026-12-20T22:46:23Z",
+    "last_seen_at": "2026-12-20T22:46:42Z",
     "active_duration_hours": 53.31,
     "active_duration_label": "2.2 dias",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "news_signature": "2fa34af36566a67d7da88f6f",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   }
 ]
