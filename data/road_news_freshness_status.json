@@ -1,13 +1,20 @@
 {
-  "updatedAt": "2026-12-20T04:45:27Z",
+  "updatedAt": "2026-12-20T10:27:49Z",
   "lookbackHours": 12.0,
-  "inputEvents": 140,
-  "keptEvents": 2,
-  "removedEvents": 138,
+  "inputEvents": 139,
+  "keptEvents": 0,
+  "removedEvents": 139,
   "plannedWindowPreserved": 0,
   "releaseLikeRemoved": 0,
   "undatedRemoved": 0,
   "removedSample": [
+    {
+      "name": "Interdição planejada por notícia pública • BR-376",
+      "road": "BR-376",
+      "source": "Fátima em Dia",
+      "reason": "public_news_older_than_12h",
+      "date": "2026-12-19T16:58:07Z"
+    },
     {
       "name": "Interdição planejada por notícia pública • BR-116",
       "road": "BR-116",
@@ -175,13 +182,6 @@
       "source": "Notícias públicas - TV Alterosa + 1 fonte(s)",
       "reason": "public_news_older_than_12h",
       "date": "2026-11-11T11:42:05Z"
-    },
-    {
-      "name": "Interdição planejada por notícia pública • BR-364",
-      "road": "BR-364",
-      "source": "Rondoniagora.com",
-      "reason": "public_news_older_than_12h",
-      "date": "2026-11-10T15:48:00Z"
     }
   ],
   "policy": "Notícias públicas antigas não reconfirmam eventos, exceto interdições planejadas com plannedEndAt ainda vigente."
