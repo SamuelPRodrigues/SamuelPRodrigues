@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-20T04:46:03Z",
+  "updatedAt": "2026-12-20T10:28:11Z",
   "queries": 6,
-  "newItemsBeforeMerge": 41,
-  "savedRoadNewsReused": 2,
+  "newItemsBeforeMerge": 67,
+  "savedRoadNewsReused": 0,
   "storedItems": 220,
-  "rejectedAsIrrelevant": 15,
+  "rejectedAsIrrelevant": 41,
   "removedPreviouslyStoredIrrelevant": 0,
   "rejectedSample": [
     {
@@ -29,17 +29,22 @@
     },
     {
       "category": "road",
+      "title": "Ônibus com 31 passageiros bate em carreta parada após incêndio na BR-364 em MT e deixa duas pessoas feridas - G1",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "road",
       "title": "Vídeo mostra motociclista e garupa caindo na BR-153 após batida contra caminhonete no interior de SP - G1",
       "reason": "not_operationally_relevant"
     },
     {
       "category": "road",
-      "title": "Criança morre após carreta conduzida pelo pai tombar com as rodas para cima na BR-153 em SC - G1",
+      "title": "Motorista fica ferido após carro invadir contramão e bater em caminhão na BR-116 - G1",
       "reason": "not_operationally_relevant"
     },
     {
       "category": "road",
-      "title": "Motorista fica ferido após carro invadir contramão e bater em caminhão na BR-116 - G1",
+      "title": "Criança morre após carreta conduzida pelo pai tombar com as rodas para cima na BR-153 em SC - G1",
       "reason": "not_operationally_relevant"
     },
     {
@@ -79,25 +84,54 @@
     },
     {
       "category": "weather_news",
-      "title": "VÍDEO: Enxurrada arrasta carros durante forte chuva em Jaú (SP) - G1",
+      "title": "Chuva no RS: dois ficam feridos após árvore cair sobre casa, carro tomba em avenida alagada e mais de 600 raios são registrados - G1",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "mobilization",
+      "title": "Após falhas, governo de SP anuncia intervenção em duas linhas de trem | Radioagência Nacional - Agência Brasil",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "mobilization",
+      "title": "Trabalhadores do transporte público da Grande Florianópolis voltam a paralisar atividades após falta de acordo sobre escala 5x2 - G1",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "mobilization",
+      "title": "Justiça estabelece circulação de 60% dos ônibus durante greve em BH - UOL Notícias",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "mobilization",
+      "title": "Sem acordo salarial, motoristas de ônibus de Belo Horizonte marcam greve geral para a próxima segunda-feira (14) - Diário do Comércio",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "mobilization",
+      "title": "Greve de ônibus em BH: Justiça exige 60% da operação - Correio do Povo Penedo",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "mobilization",
+      "title": "Greve de ônibus em BH: motoristas planejam manter paralisação nesta terça (15) a partir das 4h - Rádio Itatiaia",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "mobilization",
+      "title": "Ruas centrais de Caxias do Sul terão bloqueio total no trânsito nesta sexta-feira - GZH",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "mobilization",
+      "title": "Onze estações aderem à paralisação em BH e região metropolitana nesta sexta-feira; veja quais - G1",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "mobilization",
+      "title": "Crise no transporte público de Juiz de Fora completa uma semana, e moradores temem perder o emprego - G1",
       "reason": "not_operationally_relevant"
     }
   ],
-  "errors": [
-    {
-      "category": "mobilization",
-      "query": "(caminhoneiros OR transporte OR carga) (greve OR paralisação OR manifestação OR bloqueio) (rodovia OR estrada OR via OR acesso) when:14d",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "category": "security",
-      "query": "(operação policial OR bloqueio policial OR fiscalização OR apreensão) (rodovia OR estrada OR BR OR caminhão OR carga OR trânsito) when:7d",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "category": "operational",
-      "query": "(porto OR terminal OR acesso OR aeroporto OR balsa) (bloqueio OR interditado OR interdição OR restrição OR fila OR paralisação) when:14d",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "errors": []
 }
