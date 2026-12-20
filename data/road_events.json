@@ -9,7 +9,7 @@
     "lat": -16.686,
     "lon": -49.264,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "Rodovia GO-070 será interditada entre sábado e domingo para instalação de passarela em Goiânia; veja desvios - O Popular. Fontes consolidadas: Notícias públicas - O Popular. Localização aproximada pelo corredor monitorado.8 h. Rastreio: primeiro registro em 2026-12-19T20:19:36Z; ativo há 3.8 h.",
+    "description": "Rodovia GO-070 será interditada entre sábado e domingo para instalação de passarela em Goiânia; veja desvios - O Popular. Fontes consolidadas: Notícias públicas - O Popular. Localização aproximada pelo corredor monitorado.8 h.8 h. Rastreio: primeiro registro em 2026-12-19T20:19:36Z; ativo há 3.8 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -40,9 +40,12 @@
     "active_duration_hours": 3.78,
     "active_duration_label": "3.8 h",
     "lifecycle_status": "active",
-    "tracker_reason": "seen_in_current_feed",
+    "tracker_reason": "unchanged_public_news_not_reconfirmed",
     "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
-    "detectedRoad": "GO-070"
+    "detectedRoad": "GO-070",
+    "last_confirmed_at": "2026-12-20T00:06:20Z",
+    "news_signature": "401437a77a01bd45154079f3",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -54,7 +57,7 @@
     "lat": -25.428,
     "lon": -49.273,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "VÍDEO: BR-376 é interditada entre Fátima do Sul e Dourados após cheia do Rio Dourados - Midiamax. Fontes consolidadas: Notícias públicas - Midiamax; Notícias públicas - Campo Grande News. Localização aproximada pelo corredor monitorado.4 h. Rastreio: primeiro registro em 2026-12-19T16:40:00Z; ativo há 7.4 h.",
+    "description": "VÍDEO: BR-376 é interditada entre Fátima do Sul e Dourados após cheia do Rio Dourados - Midiamax. Fontes consolidadas: Notícias públicas - Midiamax; Notícias públicas - Campo Grande News. Localização aproximada pelo corredor monitorado.4 h.4 h. Rastreio: primeiro registro em 2026-12-19T16:40:00Z; ativo há 7.4 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -87,12 +90,14 @@
     "newsFreshnessHours": 7.44,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-19T16:40:00Z",
-    "last_seen_at": "2026-12-20T00:06:20Z",
+    "last_seen_at": "2026-12-20T00:06:39Z",
     "active_duration_hours": 7.44,
     "active_duration_label": "7.4 h",
     "lifecycle_status": "active",
     "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "news_signature": "2a7143a288c5ff7b312fbb84",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -104,7 +109,7 @@
     "lat": -9.416,
     "lon": -40.503,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "Ponte interditada na BR-235 afeta comércio e ameaça transporte de grãos no Tocantins - Gazeta do Cerrado. Fontes consolidadas: Notícias públicas - Gazeta do Cerrado. Localização aproximada pelo corredor monitorado.9 h. Rastreio: primeiro registro em 2026-12-19T13:10:24Z; ativo há 10.9 h.",
+    "description": "Ponte interditada na BR-235 afeta comércio e ameaça transporte de grãos no Tocantins - Gazeta do Cerrado. Fontes consolidadas: Notícias públicas - Gazeta do Cerrado. Localização aproximada pelo corredor monitorado.9 h.9 h. Rastreio: primeiro registro em 2026-12-19T13:10:24Z; ativo há 10.9 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -132,11 +137,14 @@
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-19T13:10:24Z",
     "last_seen_at": "2026-12-20T00:06:20Z",
-    "active_duration_hours": 10.93,
+    "active_duration_hours": 10.94,
     "active_duration_label": "10.9 h",
     "lifecycle_status": "active",
-    "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "tracker_reason": "unchanged_public_news_not_reconfirmed",
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "last_confirmed_at": "2026-12-20T00:06:20Z",
+    "news_signature": "9ca1eaee7397f341c8bd111e",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -153,7 +161,7 @@
     "state": "PR",
     "region": "Sul",
     "eventType": "Interdição planejada por notícia pública",
-    "description": "BR-376 É TOTALMENTE INTERDITADA ENTRE FÁTIMA DO SUL E DOURADOS APÓS ÁGUA INVADIR A PISTA - Fátima em Dia. Período informado: 2026-12-19T16:58:07Z até fim não identificado. Fontes consolidadas: Notícias públicas - Fátima em Dia. Localização aproximada pelo corredor monitorado.1 h. Rastreio: primeiro registro em 2026-12-19T16:58:07Z; ativo há 7.1 h.",
+    "description": "BR-376 É TOTALMENTE INTERDITADA ENTRE FÁTIMA DO SUL E DOURADOS APÓS ÁGUA INVADIR A PISTA - Fátima em Dia. Período informado: 2026-12-19T16:58:07Z até fim não identificado. Fontes consolidadas: Notícias públicas - Fátima em Dia. Localização aproximada pelo corredor monitorado.1 h.1 h. Rastreio: primeiro registro em 2026-12-19T16:58:07Z; ativo há 7.1 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -166,7 +174,7 @@
     "plannedEndAt": "",
     "plannedWindowRule": "Sem período explícito; vale a regra de frescor da notícia.",
     "lifecycle_status": "active",
-    "tracker_reason": "seen_in_current_feed",
+    "tracker_reason": "unchanged_public_news_not_reconfirmed",
     "updatedAt": "2026-12-20T00:05:05Z",
     "sources": [
       {
@@ -186,6 +194,9 @@
     "last_seen_at": "2026-12-20T00:06:20Z",
     "active_duration_hours": 7.14,
     "active_duration_label": "7.1 h",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "last_confirmed_at": "2026-12-20T00:06:20Z",
+    "news_signature": "d7f1919016c9ea23bde6b910",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   }
 ]
