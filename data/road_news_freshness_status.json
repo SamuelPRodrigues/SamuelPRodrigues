@@ -1,13 +1,20 @@
 {
-  "updatedAt": "2026-12-23T03:22:37Z",
+  "updatedAt": "2026-12-23T10:27:04Z",
   "lookbackHours": 12.0,
   "inputEvents": 144,
-  "keptEvents": 5,
-  "removedEvents": 139,
+  "keptEvents": 4,
+  "removedEvents": 140,
   "plannedWindowPreserved": 0,
   "releaseLikeRemoved": 0,
   "undatedRemoved": 0,
   "removedSample": [
+    {
+      "name": "Interdição planejada por notícia pública • BR-482",
+      "road": "BR-482",
+      "source": "Carangola Notícias",
+      "reason": "public_news_older_than_12h",
+      "date": "2026-12-22T22:11:50Z"
+    },
     {
       "name": "Interdição planejada por notícia pública • BR-116",
       "road": "BR-116",
@@ -175,13 +182,6 @@
       "source": "Folha Vitória",
       "reason": "public_news_older_than_12h",
       "date": "2026-11-11T17:24:50Z"
-    },
-    {
-      "name": "Interdição planejada por notícia pública • BR-265",
-      "road": "BR-265",
-      "source": "Notícias públicas - TV Alterosa + 1 fonte(s)",
-      "reason": "public_news_older_than_12h",
-      "date": "2026-11-11T11:42:05Z"
     }
   ],
   "policy": "Notícias públicas antigas não reconfirmam eventos, exceto interdições planejadas com plannedEndAt ainda vigente."
