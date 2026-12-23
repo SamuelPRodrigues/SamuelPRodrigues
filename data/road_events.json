@@ -9,7 +9,7 @@
     "lat": -15.601,
     "lon": -56.097,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "BR-163 segue interditada e ganha novo ponto de bloqueio parcial em Mato Grosso do Sul - Capital News. Fontes consolidadas: Notícias públicas - Capital News; Notícias públicas - LEIAGORA; Notícias públicas - A Crítica de Campo Grande. Localização aproximada pelo corredor monitorado.7 h. Rastreio: primeiro registro em 2026-12-23T17:25:33Z; ativo há 4.7 h.",
+    "description": "BR-163 segue interditada e ganha novo ponto de bloqueio parcial em Mato Grosso do Sul - Capital News. Fontes consolidadas: Notícias públicas - Capital News; Notícias públicas - LEIAGORA; Notícias públicas - A Crítica de Campo Grande. Localização aproximada pelo corredor monitorado.7 h.7 h. Rastreio: primeiro registro em 2026-12-23T17:25:33Z; ativo há 4.7 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -48,12 +48,14 @@
     "newsFreshnessHours": 4.71,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-23T17:25:33Z",
-    "last_seen_at": "2026-12-23T22:08:11Z",
-    "active_duration_hours": 4.71,
+    "last_seen_at": "2026-12-23T22:08:35Z",
+    "active_duration_hours": 4.72,
     "active_duration_label": "4.7 h",
     "lifecycle_status": "active",
     "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "news_signature": "1fe636d6251da647bef20b55",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -65,7 +67,7 @@
     "lat": -26.919,
     "lon": -49.066,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "Três pessoas morrem em acidente na BR-470 em SC e rodovia é bloqueada para trabalho dos bombeiros - NSC Total. Fontes consolidadas: Notícias públicas - NSC Total; Notícias públicas - O Município. Localização aproximada pelo corredor monitorado.9 h. Rastreio: primeiro registro em 2026-12-23T14:12:09Z; ativo há 7.9 h.",
+    "description": "Três pessoas morrem em acidente na BR-470 em SC e rodovia é bloqueada para trabalho dos bombeiros - NSC Total. Fontes consolidadas: Notícias públicas - NSC Total; Notícias públicas - O Município. Localização aproximada pelo corredor monitorado.9 h.9 h. Rastreio: primeiro registro em 2026-12-23T14:12:09Z; ativo há 7.9 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -99,11 +101,14 @@
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-23T14:12:09Z",
     "last_seen_at": "2026-12-23T22:08:11Z",
-    "active_duration_hours": 7.93,
+    "active_duration_hours": 7.94,
     "active_duration_label": "7.9 h",
     "lifecycle_status": "active",
-    "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "tracker_reason": "unchanged_public_news_not_reconfirmed",
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "last_confirmed_at": "2026-12-23T22:08:11Z",
+    "news_signature": "0b8eb261ea727e364786f888",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -115,7 +120,7 @@
     "lat": -20.469,
     "lon": -54.62,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "ALERTA! Ponte sobre o Rio Iguatemi é interditada e bloqueia totalmente o tráfego na MS-180 - Rádio Caçula. Fontes consolidadas: Notícias públicas - Rádio Caçula. Localização aproximada pelo corredor monitorado.0 h. Rastreio: primeiro registro em 2026-12-23T13:10:18Z; ativo há 9.0 h.",
+    "description": "ALERTA! Ponte sobre o Rio Iguatemi é interditada e bloqueia totalmente o tráfego na MS-180 - Rádio Caçula. Fontes consolidadas: Notícias públicas - Rádio Caçula. Localização aproximada pelo corredor monitorado.0 h.0 h. Rastreio: primeiro registro em 2026-12-23T13:10:18Z; ativo há 9.0 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -142,13 +147,15 @@
     "newsFreshnessHours": 8.96,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-23T13:10:18Z",
-    "last_seen_at": "2026-12-23T22:08:11Z",
-    "active_duration_hours": 8.96,
+    "last_seen_at": "2026-12-23T22:08:35Z",
+    "active_duration_hours": 8.97,
     "active_duration_label": "9.0 h",
     "lifecycle_status": "active",
     "tracker_reason": "seen_in_current_feed",
     "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
-    "detectedRoad": "MS-180"
+    "detectedRoad": "MS-180",
+    "news_signature": "464c8e0de657936f9398f661",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -160,7 +167,7 @@
     "lat": -20.315,
     "lon": -40.312,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "ES-482 interditada: chuva causou transbordamento e afundou asfalto da rodovia. Fontes consolidadas: Notícias públicas - G1. Localização aproximada pelo corredor monitorado.4 h. Rastreio: primeiro registro em 2026-12-23T11:44:47Z; ativo há 10.4 h.",
+    "description": "ES-482 interditada: chuva causou transbordamento e afundou asfalto da rodovia. Fontes consolidadas: Notícias públicas - G1. Localização aproximada pelo corredor monitorado.4 h.4 h. Rastreio: primeiro registro em 2026-12-23T11:44:47Z; ativo há 10.4 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -188,11 +195,14 @@
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-23T11:44:47Z",
     "last_seen_at": "2026-12-23T22:08:11Z",
-    "active_duration_hours": 10.39,
+    "active_duration_hours": 10.4,
     "active_duration_label": "10.4 h",
     "lifecycle_status": "active",
-    "tracker_reason": "seen_in_current_feed",
+    "tracker_reason": "unchanged_public_news_not_reconfirmed",
     "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
-    "detectedRoad": "ES-482"
+    "detectedRoad": "ES-482",
+    "last_confirmed_at": "2026-12-23T22:08:11Z",
+    "news_signature": "8706828aad5f86e212b128b9",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   }
 ]
