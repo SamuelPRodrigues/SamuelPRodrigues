@@ -1,6 +1,50 @@
 [
   {
     "active": true,
+    "name": "Interdição ou bloqueio por notícia pública • BR-277",
+    "road": "BR-277",
+    "corridor": "Curitiba / São José dos Pinhais • BR-116 / BR-376 / BR-277 / BR-476",
+    "isMainRoad": true,
+    "fallbackCorridor": true,
+    "lat": -25.428,
+    "lon": -49.273,
+    "eventType": "Interdição ou bloqueio por notícia pública",
+    "description": "BR-277 com interdição total no dia de Natal após capotamento entre Curitiba e Litoral - Tribuna do Paraná. Fontes consolidadas: Notícias públicas - Tribuna do Paraná. Localização aproximada pelo corredor monitorado.7 h. Rastreio: primeiro registro em 2026-12-24T17:42:00Z; ativo há 3.7 h.",
+    "risk": 69,
+    "severity": "Alto",
+    "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
+    "source": "Notícias públicas - Tribuna do Paraná",
+    "sourceProvider": "Noticias publicas consolidadas",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT21BWnk3MDVTTG1HSXM1NE5meEZWN3RsUXVYeFhBX3NDc2h3Y3paZEp4NFRCSGhkMFdReXp0b3czSERNLVpJQVo2eXJsd0tWT3hCT0cyVWpWSmZKdkx3THJRaHo5NzhLRllaSkVqN2VBbjIzX0c5V0gxLTk1bTgwTmlxZE9JVXowRkZtZWNrTGxOLS1FU1HSAZsBQVVfeXFMTzZoV0hoZDROYThCTXZhblBLVmxWNVdBTFdOdE5PcFdkTThlQXp0ekFUTlcyVUk0UTcyT0w0V0NkTUpvLTU3MUJsZkJucnpER0tRUnNxMHBESjIzcW5LWVJMRXVyaVMtR1UtbFN6c2VGRkVvWmVkcllYd2Q2NjdidlV5R3ZuTTB3b25hdzNJQTNvQmdrNnVfUnVyQzA",
+    "headline": "BR-277 com interdição total no dia de Natal após capotamento entre Curitiba e Litoral - Tribuna do Paraná",
+    "newsDate": "Thu, 24 Dec 2026 17:42:00 GMT",
+    "updatedAt": "2026-12-24T21:24:48Z",
+    "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT21BWnk3MDVTTG1HSXM1NE5meEZWN3RsUXVYeFhBX3NDc2h3Y3paZEp4NFRCSGhkMFdReXp0b3czSERNLVpJQVo2eXJsd0tWT3hCT0cyVWpWSmZKdkx3THJRaHo5NzhLRllaSkVqN2VBbjIzX0c5V0gxLTk1bTgwTmlxZE9JVXowRkZtZWNrTGxOLS1FU1HSAZsBQVVfeXFMTzZoV0hoZDROYThCTXZhblBLVmxWNVdBTFdOdE5PcFdkTThlQXp0ekFUTlcyVUk0UTcyT0w0V0NkTUpvLTU3MUJsZkJucnpER0tRUnNxMHBESjIzcW5LWVJMRXVyaVMtR1UtbFN6c2VGRkVvWmVkcllYd2Q2NjdidlV5R3ZuTTB3b25hdzNJQTNvQmdrNnVfUnVyQzA",
+    "sources": [
+      {
+        "source": "Notícias públicas - Tribuna do Paraná",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT21BWnk3MDVTTG1HSXM1NE5meEZWN3RsUXVYeFhBX3NDc2h3Y3paZEp4NFRCSGhkMFdReXp0b3czSERNLVpJQVo2eXJsd0tWT3hCT0cyVWpWSmZKdkx3THJRaHo5NzhLRllaSkVqN2VBbjIzX0c5V0gxLTk1bTgwTmlxZE9JVXowRkZtZWNrTGxOLS1FU1HSAZsBQVVfeXFMTzZoV0hoZDROYThCTXZhblBLVmxWNVdBTFdOdE5PcFdkTThlQXp0ekFUTlcyVUk0UTcyT0w0V0NkTUpvLTU3MUJsZkJucnpER0tRUnNxMHBESjIzcW5LWVJMRXVyaVMtR1UtbFN6c2VGRkVvWmVkcllYd2Q2NjdidlV5R3ZuTTB3b25hdzNJQTNvQmdrNnVfUnVyQzA",
+        "headline": "BR-277 com interdição total no dia de Natal após capotamento entre Curitiba e Litoral - Tribuna do Paraná",
+        "date": "Thu, 24 Dec 2026 17:42:00 GMT"
+      }
+    ],
+    "sourceCount": 1,
+    "dedupedFrom": 1,
+    "duplicatePolicy": "Noticias publicas da mesma situacao rodoviaria ou da mesma matéria sao consolidadas em um unico evento.",
+    "stable_event_id": "344555a1bfadbb849ca5350e",
+    "event_id": "344555a1bfadbb849ca5350e",
+    "newsFreshnessHours": 3.73,
+    "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
+    "first_seen_at": "2026-12-24T17:42:00Z",
+    "last_seen_at": "2026-12-24T21:26:04Z",
+    "active_duration_hours": 3.73,
+    "active_duration_label": "3.7 h",
+    "lifecycle_status": "active",
+    "tracker_reason": "seen_in_current_feed",
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+  },
+  {
+    "active": true,
     "name": "Interdição ou bloqueio por notícia pública • BR-116 / PR-508",
     "road": "BR-116 / PR-508",
     "corridor": "Curitiba / São José dos Pinhais • BR-116 / BR-376 / BR-277 / BR-476",
@@ -9,7 +53,7 @@
     "lat": -25.428,
     "lon": -49.273,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "PR-508 é interditada após acidente com morte e quatro feridos em Matinhos - JB Litoral. Fontes consolidadas: Notícias públicas - JB Litoral. Localização aproximada pelo corredor monitorado. Rastreio: primeiro registro em 2026-12-24T16:09:40Z; ativo há 25 min.",
+    "description": "PR-508 é interditada após acidente com morte e quatro feridos em Matinhos - JB Litoral. Fontes consolidadas: Notícias públicas - JB Litoral. Localização aproximada pelo corredor monitorado.3 h. Rastreio: primeiro registro em 2026-12-24T16:09:40Z; ativo há 5.3 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -18,7 +62,7 @@
     "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUDdZTkg2eGs1UHZlcUlSY2dxWHZPR1pSWEYxUlBNbWItdzJxYjI5dWl2S2hZc3NpMXh3ZncxenpfM0k3aGFmckxlTjF5NFJLZDNsNldjNXl5NHNOZGV5cXdJN0FXWGxmRTgtOWRUdjNsV3F3SHlxZkNFZmhKSDB3cVZoTDFTcWo0ZWZvc1RtckR0dDJqUkJLa3RSa2g3M2xGNXk0bVE5R1NOajQ",
     "headline": "PR-508 é interditada após acidente com morte e quatro feridos em Matinhos - JB Litoral",
     "newsDate": "Thu, 24 Dec 2026 16:09:40 GMT",
-    "updatedAt": "2026-12-24T16:32:38Z",
+    "updatedAt": "2026-12-24T21:24:48Z",
     "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUDdZTkg2eGs1UHZlcUlSY2dxWHZPR1pSWEYxUlBNbWItdzJxYjI5dWl2S2hZc3NpMXh3ZncxenpfM0k3aGFmckxlTjF5NFJLZDNsNldjNXl5NHNOZGV5cXdJN0FXWGxmRTgtOWRUdjNsV3F3SHlxZkNFZmhKSDB3cVZoTDFTcWo0ZWZvc1RtckR0dDJqUkJLa3RSa2g3M2xGNXk0bVE5R1NOajQ",
     "sources": [
       {
@@ -33,17 +77,15 @@
     "duplicatePolicy": "Noticias publicas da mesma situacao rodoviaria ou da mesma matéria sao consolidadas em um unico evento.",
     "stable_event_id": "0d6498e6f54eda2fc67789dc",
     "event_id": "0d6498e6f54eda2fc67789dc",
-    "newsFreshnessHours": 0.4,
+    "newsFreshnessHours": 5.27,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-24T16:09:40Z",
-    "last_seen_at": "2026-12-24T16:34:23Z",
-    "active_duration_hours": 0.41,
-    "active_duration_label": "25 min",
+    "last_seen_at": "2026-12-24T21:26:04Z",
+    "active_duration_hours": 5.27,
+    "active_duration_label": "5.3 h",
     "lifecycle_status": "active",
     "tracker_reason": "seen_in_current_feed",
     "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
-    "detectedRoad": "PR-508",
-    "news_signature": "2ff83bbd1fce809234528c48",
-    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
+    "detectedRoad": "PR-508"
   }
 ]
