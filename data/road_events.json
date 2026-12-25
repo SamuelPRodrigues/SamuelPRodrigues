@@ -9,7 +9,7 @@
     "lat": -25.428,
     "lon": -49.273,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "BR-277 com interdição total no dia de Natal após capotamento entre Curitiba e Litoral - Tribuna do Paraná. Fontes consolidadas: Notícias públicas - Tribuna do Paraná. Localização aproximada pelo corredor monitorado.0 h. Rastreio: primeiro registro em 2026-12-24T17:42:00Z; ativo há 8.0 h.",
+    "description": "BR-277 com interdição total no dia de Natal após capotamento entre Curitiba e Litoral - Tribuna do Paraná. Fontes consolidadas: Notícias públicas - Tribuna do Paraná. Localização aproximada pelo corredor monitorado.0 h.0 h. Rastreio: primeiro registro em 2026-12-24T17:42:00Z; ativo há 8.0 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -36,12 +36,14 @@
     "newsFreshnessHours": 7.96,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-24T17:42:00Z",
-    "last_seen_at": "2026-12-25T01:39:37Z",
-    "active_duration_hours": 7.96,
+    "last_seen_at": "2026-12-25T01:39:57Z",
+    "active_duration_hours": 7.97,
     "active_duration_label": "8.0 h",
     "lifecycle_status": "active",
     "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "news_signature": "355d9f7badcb6db550920ac9",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -53,7 +55,7 @@
     "lat": -25.428,
     "lon": -49.273,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "PR-508 é interditada após acidente com morte e quatro feridos em Matinhos - JB Litoral. Fontes consolidadas: Notícias públicas - JB Litoral. Localização aproximada pelo corredor monitorado.5 h. Rastreio: primeiro registro em 2026-12-24T16:09:40Z; ativo há 9.5 h.",
+    "description": "PR-508 é interditada após acidente com morte e quatro feridos em Matinhos - JB Litoral. Fontes consolidadas: Notícias públicas - JB Litoral. Localização aproximada pelo corredor monitorado.5 h.5 h. Rastreio: primeiro registro em 2026-12-24T16:09:40Z; ativo há 9.5 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -81,11 +83,14 @@
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-24T16:09:40Z",
     "last_seen_at": "2026-12-25T01:39:37Z",
-    "active_duration_hours": 9.5,
+    "active_duration_hours": 9.51,
     "active_duration_label": "9.5 h",
     "lifecycle_status": "active",
-    "tracker_reason": "seen_in_current_feed",
+    "tracker_reason": "unchanged_public_news_not_reconfirmed",
     "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
-    "detectedRoad": "PR-508"
+    "detectedRoad": "PR-508",
+    "last_confirmed_at": "2026-12-25T01:39:37Z",
+    "news_signature": "2ff83bbd1fce809234528c48",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   }
 ]
