@@ -1,1 +1,46 @@
-[]
+[
+  {
+    "active": true,
+    "name": "Interdição ou bloqueio por notícia pública • BR-376",
+    "road": "BR-376",
+    "corridor": "Curitiba / São José dos Pinhais • BR-116 / BR-376 / BR-277 / BR-476",
+    "isMainRoad": true,
+    "fallbackCorridor": true,
+    "lat": -25.428,
+    "lon": -49.273,
+    "eventType": "Interdição ou bloqueio por notícia pública",
+    "description": "Cheia destrói acostamento e mantém BR-376 interditada entre Dourados e Fátima do Sul - Dourados Informa. Fontes consolidadas: Notícias públicas - Dourados Informa. Localização aproximada pelo corredor monitorado.9 h. Rastreio: primeiro registro em 2026-12-26T12:13:00Z; ativo há 1.9 h.",
+    "risk": 69,
+    "severity": "Alto",
+    "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
+    "source": "Notícias públicas - Dourados Informa",
+    "sourceProvider": "Noticias publicas consolidadas",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOWhZVlVuVWZ2Qm5xaU1vNXQ5cXIzbVpSQS1ibHh0WDlxNzR4RlBtU25NVnlCRWtrd05uczVfNzVnRUd5dUlWWWwyQWxmZDAtS2VmamJMd29wcFVBbVR6LXJpRlNHY2tTdFlpNzlPTG5LNkticmd0bktaX1p2R3RGOVBjZlJJV2FjMHpPOWNLbUhGekVWM3N0V21jOG5RWWhGTnVwU3BMVFUyUUY4Z3JweHVJQWVjQVBvRkJCbnM0MXRnV2pmMXM5TWZ3",
+    "headline": "Cheia destrói acostamento e mantém BR-376 interditada entre Dourados e Fátima do Sul - Dourados Informa",
+    "newsDate": "Sat, 26 Dec 2026 12:13:00 GMT",
+    "updatedAt": "2026-12-26T14:04:32Z",
+    "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOWhZVlVuVWZ2Qm5xaU1vNXQ5cXIzbVpSQS1ibHh0WDlxNzR4RlBtU25NVnlCRWtrd05uczVfNzVnRUd5dUlWWWwyQWxmZDAtS2VmamJMd29wcFVBbVR6LXJpRlNHY2tTdFlpNzlPTG5LNkticmd0bktaX1p2R3RGOVBjZlJJV2FjMHpPOWNLbUhGekVWM3N0V21jOG5RWWhGTnVwU3BMVFUyUUY4Z3JweHVJQWVjQVBvRkJCbnM0MXRnV2pmMXM5TWZ3",
+    "sources": [
+      {
+        "source": "Notícias públicas - Dourados Informa",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOWhZVlVuVWZ2Qm5xaU1vNXQ5cXIzbVpSQS1ibHh0WDlxNzR4RlBtU25NVnlCRWtrd05uczVfNzVnRUd5dUlWWWwyQWxmZDAtS2VmamJMd29wcFVBbVR6LXJpRlNHY2tTdFlpNzlPTG5LNkticmd0bktaX1p2R3RGOVBjZlJJV2FjMHpPOWNLbUhGekVWM3N0V21jOG5RWWhGTnVwU3BMVFUyUUY4Z3JweHVJQWVjQVBvRkJCbnM0MXRnV2pmMXM5TWZ3",
+        "headline": "Cheia destrói acostamento e mantém BR-376 interditada entre Dourados e Fátima do Sul - Dourados Informa",
+        "date": "Sat, 26 Dec 2026 12:13:00 GMT"
+      }
+    ],
+    "sourceCount": 1,
+    "dedupedFrom": 1,
+    "duplicatePolicy": "Noticias publicas da mesma situacao rodoviaria ou da mesma matéria sao consolidadas em um unico evento.",
+    "stable_event_id": "f48326f1b1e685cd8a35a42c",
+    "event_id": "f48326f1b1e685cd8a35a42c",
+    "newsFreshnessHours": 1.88,
+    "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
+    "first_seen_at": "2026-12-26T12:13:00Z",
+    "last_seen_at": "2026-12-26T14:05:50Z",
+    "active_duration_hours": 1.88,
+    "active_duration_label": "1.9 h",
+    "lifecycle_status": "active",
+    "tracker_reason": "seen_in_current_feed",
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+  }
+]
