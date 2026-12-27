@@ -9,7 +9,7 @@
     "lat": -25.428,
     "lon": -49.273,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "Dois carros pegam fogo após acidente grave e PR-151 é interditada - aRede - aRede. Fontes consolidadas: Notícias públicas - aRede. Localização aproximada pelo corredor monitorado.1 h. Rastreio: primeiro registro em 2026-12-27T14:52:26Z; ativo há 8.1 h.",
+    "description": "Dois carros pegam fogo após acidente grave e PR-151 é interditada - aRede - aRede. Fontes consolidadas: Notícias públicas - aRede. Localização aproximada pelo corredor monitorado.1 h.1 h. Rastreio: primeiro registro em 2026-12-27T14:52:26Z; ativo há 8.1 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -37,11 +37,14 @@
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-27T14:52:26Z",
     "last_seen_at": "2026-12-27T22:55:23Z",
-    "active_duration_hours": 8.05,
+    "active_duration_hours": 8.06,
     "active_duration_label": "8.1 h",
     "lifecycle_status": "active",
-    "tracker_reason": "seen_in_current_feed",
+    "tracker_reason": "unchanged_public_news_not_reconfirmed",
     "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
-    "detectedRoad": "PR-151"
+    "detectedRoad": "PR-151",
+    "last_confirmed_at": "2026-12-27T22:55:23Z",
+    "news_signature": "df650a1961bae44c16701469",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   }
 ]
