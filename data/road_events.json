@@ -36,12 +36,14 @@
     "newsFreshnessHours": 0.65,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-29T18:24:00Z",
-    "last_seen_at": "2026-12-29T19:02:44Z",
+    "last_seen_at": "2026-12-29T19:03:05Z",
     "active_duration_hours": 0.65,
     "active_duration_label": "39 min",
     "lifecycle_status": "active",
     "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "news_signature": "2be50b5fb5554ecc4b6af9f8",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -53,7 +55,7 @@
     "lat": -25.428,
     "lon": -49.273,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "Trabalhadores flagram sucuri gigante em trecho interditado da PR-082; COM VÍDEO - Jornal Ilustrado. Fontes consolidadas: Notícias públicas - Jornal Ilustrado. Localização aproximada pelo corredor monitorado. Rastreio: primeiro registro em 2026-12-29T18:19:28Z; ativo há 43 min.",
+    "description": "Trabalhadores flagram sucuri gigante em trecho interditado da PR-082; COM VÍDEO - Jornal Ilustrado. Fontes consolidadas: Notícias públicas - Jornal Ilustrado. Localização aproximada pelo corredor monitorado. Rastreio: primeiro registro em 2026-12-29T18:19:28Z; ativo há 44 min.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -80,13 +82,15 @@
     "newsFreshnessHours": 0.72,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-29T18:19:28Z",
-    "last_seen_at": "2026-12-29T19:02:44Z",
-    "active_duration_hours": 0.72,
-    "active_duration_label": "43 min",
+    "last_seen_at": "2026-12-29T19:03:05Z",
+    "active_duration_hours": 0.73,
+    "active_duration_label": "44 min",
     "lifecycle_status": "active",
     "tracker_reason": "seen_in_current_feed",
     "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
-    "detectedRoad": "PR-082"
+    "detectedRoad": "PR-082",
+    "news_signature": "290e85546354176a8a3b8e41",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -98,7 +102,7 @@
     "lat": -12.152,
     "lon": -44.99,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "Motoristas são flagrados removendo barreiras para atravessar trecho interditado da SP-333 em Echaporã - Âncora 1. Fontes consolidadas: Notícias públicas - Âncora 1. Localização aproximada pelo corredor monitorado.2 h. Rastreio: primeiro registro em 2026-12-29T12:48:00Z; ativo há 6.2 h.",
+    "description": "Motoristas são flagrados removendo barreiras para atravessar trecho interditado da SP-333 em Echaporã - Âncora 1. Fontes consolidadas: Notícias públicas - Âncora 1. Localização aproximada pelo corredor monitorado.2 h.2 h. Rastreio: primeiro registro em 2026-12-29T12:48:00Z; ativo há 6.2 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -125,13 +129,15 @@
     "newsFreshnessHours": 6.25,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-29T12:48:00Z",
-    "last_seen_at": "2026-12-29T19:02:44Z",
+    "last_seen_at": "2026-12-29T19:03:05Z",
     "active_duration_hours": 6.25,
     "active_duration_label": "6.2 h",
     "lifecycle_status": "active",
     "tracker_reason": "seen_in_current_feed",
     "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
-    "detectedRoad": "SP-333"
+    "detectedRoad": "SP-333",
+    "news_signature": "02dd08ace50a5e5225e5bf83",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -143,7 +149,7 @@
     "lat": -19.916,
     "lon": -43.934,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "Trânsito permanece totalmente interditado na BR-381 após acidente em Belo Oriente. Fontes consolidadas: Notícias públicas - G1; Notícias públicas - DeFato Online; Notícias públicas - Rádio Itatiaia; Notícias públicas - Rádio Mundo Melhor 97,7FM e 93,5FM; Notícias públicas - Metrópoles; Notícias públicas - n3news.com.br; +1 fonte(s). Localização aproximada pelo corredor monitorado.9 h. Rastreio: primeiro registro em 2026-12-29T11:09:17Z; ativo há 7.9 h.",
+    "description": "Trânsito permanece totalmente interditado na BR-381 após acidente em Belo Oriente. Fontes consolidadas: Notícias públicas - G1; Notícias públicas - DeFato Online; Notícias públicas - Rádio Itatiaia; Notícias públicas - Rádio Mundo Melhor 97,7FM e 93,5FM; Notícias públicas - Metrópoles; Notícias públicas - n3news.com.br; +1 fonte(s). Localização aproximada pelo corredor monitorado.9 h.9 h. Rastreio: primeiro registro em 2026-12-29T11:09:17Z; ativo há 7.9 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -218,12 +224,14 @@
     "newsFreshnessHours": 7.89,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-29T11:09:17Z",
-    "last_seen_at": "2026-12-29T19:02:44Z",
-    "active_duration_hours": 7.89,
+    "last_seen_at": "2026-12-29T19:03:05Z",
+    "active_duration_hours": 7.9,
     "active_duration_label": "7.9 h",
     "lifecycle_status": "active",
     "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "news_signature": "68248685cd8f7e90b1682b5e",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -240,7 +248,7 @@
     "state": "MG",
     "region": "Sudeste",
     "eventType": "Interdição planejada por notícia pública",
-    "description": "Motorista morre carbonizado em acidente na BR-381 com bitrem de combustível; pista segue totalmente interditada nesta terça (29) - radioeducadoramg.com.br. Período informado: 2026-12-29T03:00:00Z até 2026-12-30T02:59:59Z. Fontes consolidadas: Notícias públicas - radioeducadoramg.com.br. Localização aproximada pelo corredor monitorado.1 h. Rastreio: primeiro registro em 2026-12-29T03:00:00Z; ativo há 16.1 h.",
+    "description": "Motorista morre carbonizado em acidente na BR-381 com bitrem de combustível; pista segue totalmente interditada nesta terça (29) - radioeducadoramg.com.br. Período informado: 2026-12-29T03:00:00Z até 2026-12-30T02:59:59Z. Fontes consolidadas: Notícias públicas - radioeducadoramg.com.br. Localização aproximada pelo corredor monitorado.1 h.1 h. Rastreio: primeiro registro em 2026-12-29T03:00:00Z; ativo há 16.1 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -269,9 +277,11 @@
     "duplicatePolicy": "Noticias publicas da mesma situacao rodoviaria ou da mesma matéria sao consolidadas em um unico evento.",
     "newsFreshnessRule": "Evento preservado porque a notícia informa período de interdição ainda vigente.",
     "first_seen_at": "2026-12-29T03:00:00Z",
-    "last_seen_at": "2026-12-29T19:02:44Z",
+    "last_seen_at": "2026-12-29T19:03:05Z",
     "active_duration_hours": 16.05,
     "active_duration_label": "16.1 h",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "news_signature": "697f1df9ced6469ab636e232",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   }
 ]
