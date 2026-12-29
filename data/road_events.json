@@ -9,7 +9,7 @@
     "lat": -19.916,
     "lon": -43.934,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "BR-381 é interditada após incêndio de caminhão-tanque e morte de motorista - O Tempo. Fontes consolidadas: Notícias públicas - O Tempo; Notícias públicas - Rádio Itatiaia. Localização aproximada pelo corredor monitorado.2 h. Rastreio: primeiro registro em 2026-12-29T09:21:32Z; ativo há 2.2 h.",
+    "description": "BR-381 é interditada após incêndio de caminhão-tanque e morte de motorista - O Tempo. Fontes consolidadas: Notícias públicas - O Tempo; Notícias públicas - Rádio Itatiaia. Localização aproximada pelo corredor monitorado.2 h.2 h. Rastreio: primeiro registro em 2026-12-29T09:21:32Z; ativo há 2.2 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -42,11 +42,13 @@
     "newsFreshnessHours": 2.17,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-29T09:21:32Z",
-    "last_seen_at": "2026-12-29T11:31:59Z",
-    "active_duration_hours": 2.17,
+    "last_seen_at": "2026-12-29T11:32:27Z",
+    "active_duration_hours": 2.18,
     "active_duration_label": "2.2 h",
     "lifecycle_status": "active",
     "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "news_signature": "f3bed1f89bb843f4bce08ae4",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   }
 ]
