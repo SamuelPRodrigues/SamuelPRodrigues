@@ -1,13 +1,20 @@
 {
-  "updatedAt": "2026-12-30T06:41:27Z",
+  "updatedAt": "2026-12-30T14:45:15Z",
   "lookbackHours": 12.0,
-  "inputEvents": 146,
-  "keptEvents": 4,
-  "removedEvents": 142,
+  "inputEvents": 144,
+  "keptEvents": 1,
+  "removedEvents": 143,
   "plannedWindowPreserved": 0,
   "releaseLikeRemoved": 0,
   "undatedRemoved": 0,
   "removedSample": [
+    {
+      "name": "Interdição planejada por notícia pública • BR-463",
+      "road": "BR-463",
+      "source": "Notícias públicas - Midiamax",
+      "reason": "public_news_older_than_12h",
+      "date": "2026-12-29T19:45:00Z"
+    },
     {
       "name": "Interdição planejada por notícia pública • BR-482",
       "road": "BR-482",
@@ -175,13 +182,6 @@
       "source": "Notícias públicas - Rede 98",
       "reason": "public_news_older_than_12h",
       "date": "2026-11-13T13:16:00Z"
-    },
-    {
-      "name": "Interdição planejada por notícia pública • BR-101",
-      "road": "BR-101",
-      "source": "Tribuna Online",
-      "reason": "public_news_older_than_12h",
-      "date": "2026-11-13T01:15:20Z"
     }
   ],
   "policy": "Notícias públicas antigas não reconfirmam eventos, exceto interdições planejadas com plannedEndAt ainda vigente."
