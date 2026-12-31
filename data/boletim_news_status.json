@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-31T16:41:31Z",
+  "updatedAt": "2026-12-31T22:18:12Z",
   "queries": 6,
-  "newItemsBeforeMerge": 65,
+  "newItemsBeforeMerge": 62,
   "savedRoadNewsReused": 3,
   "storedItems": 220,
-  "rejectedAsIrrelevant": 28,
+  "rejectedAsIrrelevant": 49,
   "removedPreviouslyStoredIrrelevant": 0,
   "rejectedSample": [
     {
@@ -14,7 +14,17 @@
     },
     {
       "category": "road",
+      "title": "Anac prorroga prazo para obras no Aeroporto de Fernando de Noronha - Agência Brasil",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "road",
       "title": "Motociclista morre após pneu estourar e moto bater contra defensa metálica na Raposo Tavares; filho ficou ferido - G1",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "road",
+      "title": "Mulher morre em colisão de carro com caminhão que levava máquinas agrícolas em rodovia do interior de SP - G1",
       "reason": "not_operationally_relevant"
     },
     {
@@ -29,17 +39,7 @@
     },
     {
       "category": "road",
-      "title": "Mulher morre em colisão de carro com caminhão que levava máquinas agrícolas em rodovia do interior de SP - G1",
-      "reason": "not_operationally_relevant"
-    },
-    {
-      "category": "road",
       "title": "Mulher de 80 anos morre e cinco pessoas ficam feridas em batida entre carros na BR-040, em MG - G1",
-      "reason": "not_operationally_relevant"
-    },
-    {
-      "category": "road",
-      "title": "Governo de MT duplica 339 km de pistas e transforma a BR-163 - Secom MT",
       "reason": "not_operationally_relevant"
     },
     {
@@ -69,12 +69,27 @@
     },
     {
       "category": "weather_news",
+      "title": "Temporal com ventos de 100 km/h causa destruição e deixa 70% de Foz do Iguaçu sem luz - Brasil de Fato",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "weather_news",
       "title": "Era por volta de 16 horas, quando o céu nublado deu lugar a nuvens mais carregadas em Gramado e Canela. Uma forte tempestade atingiu a região, com chuva forte e intensas rajadas de",
       "reason": "not_operationally_relevant"
     },
     {
       "category": "weather_news",
       "title": "Seis horas após o forte temporal que atingiu quase toda a metade leste do Rio Grande do Sul nesta quarta-feira (30), incluindo a região de Gramado e Canela, as duas cidades têm mil",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "weather_news",
+      "title": "Os temporais que atingiram Gramado e Canela na tarde de quarta-feira (30) deixaram mais de 200 casas destelhadas nas duas cidades. As informações são da Defesa Civil dos municípios",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "weather_news",
+      "title": "Temporal derruba postes, árvores e destrói feira gastronômica de cidade do Paraná - G1",
       "reason": "not_operationally_relevant"
     },
     {
@@ -89,17 +104,12 @@
     },
     {
       "category": "weather_news",
-      "title": "Temporal derruba postes, árvores e destrói feira gastronômica de cidade do Paraná - G1",
-      "reason": "not_operationally_relevant"
-    },
-    {
-      "category": "weather_news",
-      "title": "Após temporal, Campinas amanhece com asfalto danificado, buracos e vias sinalizadas; veja estragos na região - G1",
-      "reason": "not_operationally_relevant"
-    },
-    {
-      "category": "weather_news",
       "title": "VÍDEO: Chuva de granizo atinge distrito de cidade baiana durante onda de calor - G1",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "mobilization",
+      "title": "Cidade terá operação especial de trânsito para Encontro de Natal e Rio Réveillon 2027 - Prefeitura da Cidade do Rio de Janeiro",
       "reason": "not_operationally_relevant"
     },
     {
@@ -121,23 +131,7 @@
       "category": "mobilization",
       "title": "Tombamento de carreta carregada com algodão trava Fernão Dias - Terra do Mandu",
       "reason": "not_operationally_relevant"
-    },
-    {
-      "category": "mobilization",
-      "title": "Nova etapa da obra do túnel vai bloquear trecho da Matteo Gianella, em Caxias; haverá mudanças no transporte coletivo - GZH",
-      "reason": "not_operationally_relevant"
-    },
-    {
-      "category": "mobilization",
-      "title": "Cerca de 60 ônibus da empresa Transporte Marina deixaram de circular na manhã desta terça-feira (22), após motoristas paralisarem as atividades por atraso no pagamento do adiantame",
-      "reason": "not_operationally_relevant"
     }
   ],
-  "errors": [
-    {
-      "category": "security",
-      "query": "(operação policial OR bloqueio policial OR fiscalização OR apreensão) (rodovia OR estrada OR BR OR caminhão OR carga OR trânsito) when:7d",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "errors": []
 }
