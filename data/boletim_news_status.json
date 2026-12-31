@@ -1,20 +1,15 @@
 {
-  "updatedAt": "2026-12-31T08:33:01Z",
+  "updatedAt": "2026-12-31T16:41:31Z",
   "queries": 6,
-  "newItemsBeforeMerge": 57,
-  "savedRoadNewsReused": 0,
+  "newItemsBeforeMerge": 65,
+  "savedRoadNewsReused": 3,
   "storedItems": 220,
-  "rejectedAsIrrelevant": 51,
+  "rejectedAsIrrelevant": 28,
   "removedPreviouslyStoredIrrelevant": 0,
   "rejectedSample": [
     {
       "category": "road",
       "title": "Corpo de goleiro do Santos é encontrado após acidente em Búzios - Agência Brasil",
-      "reason": "not_operationally_relevant"
-    },
-    {
-      "category": "road",
-      "title": "Batida de frente entre carros deixa um morto e três feridos na BR-267, em Leopoldina - G1",
       "reason": "not_operationally_relevant"
     },
     {
@@ -64,11 +59,6 @@
     },
     {
       "category": "road",
-      "title": "Batida entre carreta e motos deixa dois mortos na BR-040 em MG - G1",
-      "reason": "not_operationally_relevant"
-    },
-    {
-      "category": "road",
       "title": "Psicóloga morre após carro capotar na BR-364 - G1",
       "reason": "not_operationally_relevant"
     },
@@ -89,12 +79,12 @@
     },
     {
       "category": "weather_news",
-      "title": "Enchentes afetam casas durante forte chuva em Campinas - G1",
+      "title": "Temporal com granizo abre buracos no asfalto, alaga avenidas e paralisa poços de abastecimento em Bauru - G1",
       "reason": "not_operationally_relevant"
     },
     {
       "category": "weather_news",
-      "title": "Temporal com granizo abre buracos no asfalto, alaga avenidas e paralisa poços de abastecimento em Bauru - G1",
+      "title": "Enchentes afetam casas durante forte chuva em Campinas - G1",
       "reason": "not_operationally_relevant"
     },
     {
@@ -104,22 +94,12 @@
     },
     {
       "category": "weather_news",
-      "title": "VÍDEO: Chuva de granizo atinge distrito de cidade baiana durante onda de calor - G1",
-      "reason": "not_operationally_relevant"
-    },
-    {
-      "category": "weather_news",
       "title": "Após temporal, Campinas amanhece com asfalto danificado, buracos e vias sinalizadas; veja estragos na região - G1",
       "reason": "not_operationally_relevant"
     },
     {
       "category": "weather_news",
-      "title": "Temporal em Barreirinha: chuva forte e ventania causam estragos na cidade - G1",
-      "reason": "not_operationally_relevant"
-    },
-    {
-      "category": "mobilization",
-      "title": "Cidade terá operação especial de trânsito para Encontro de Natal e Rio Réveillon 2027 - Prefeitura da Cidade do Rio de Janeiro",
+      "title": "VÍDEO: Chuva de granizo atinge distrito de cidade baiana durante onda de calor - G1",
       "reason": "not_operationally_relevant"
     },
     {
@@ -131,7 +111,33 @@
       "category": "mobilization",
       "title": "Greve dos motoristas de ônibus chega ao fim sob punição contra os trabalhadores, mas impõe crise política na prefeitura de Damião que recua sobre o aumento da tarifa - Esquerda Diá",
       "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "mobilization",
+      "title": "Réveillon 2027: saiba como fica o trânsito na cidade - VEJA RIO",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "mobilization",
+      "title": "Tombamento de carreta carregada com algodão trava Fernão Dias - Terra do Mandu",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "mobilization",
+      "title": "Nova etapa da obra do túnel vai bloquear trecho da Matteo Gianella, em Caxias; haverá mudanças no transporte coletivo - GZH",
+      "reason": "not_operationally_relevant"
+    },
+    {
+      "category": "mobilization",
+      "title": "Cerca de 60 ônibus da empresa Transporte Marina deixaram de circular na manhã desta terça-feira (22), após motoristas paralisarem as atividades por atraso no pagamento do adiantame",
+      "reason": "not_operationally_relevant"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "category": "security",
+      "query": "(operação policial OR bloqueio policial OR fiscalização OR apreensão) (rodovia OR estrada OR BR OR caminhão OR carga OR trânsito) when:7d",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ]
 }
