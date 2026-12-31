@@ -9,7 +9,7 @@
     "lat": -20.469,
     "lon": -54.62,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "MS-379 segue interditada e motoristas devem usar desvio pela MS-378 - Folha MS. Fontes consolidadas: Notícias públicas - Folha MS. Localização aproximada pelo corredor monitorado.9 h. Rastreio: primeiro registro em 2026-12-30T18:40:00Z; ativo há 6.9 h.",
+    "description": "MS-379 segue interditada e motoristas devem usar desvio pela MS-378 - Folha MS. Fontes consolidadas: Notícias públicas - Folha MS. Localização aproximada pelo corredor monitorado.9 h.9 h. Rastreio: primeiro registro em 2026-12-30T18:40:00Z; ativo há 6.9 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -37,12 +37,15 @@
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-30T18:40:00Z",
     "last_seen_at": "2026-12-31T01:34:53Z",
-    "active_duration_hours": 6.91,
+    "active_duration_hours": 6.92,
     "active_duration_label": "6.9 h",
     "lifecycle_status": "active",
-    "tracker_reason": "seen_in_current_feed",
+    "tracker_reason": "unchanged_public_news_not_reconfirmed",
     "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
-    "detectedRoad": "MS-379"
+    "detectedRoad": "MS-379",
+    "last_confirmed_at": "2026-12-31T01:34:53Z",
+    "news_signature": "c198c4d5c2657fa36389b116",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -54,7 +57,7 @@
     "lat": -12.152,
     "lon": -44.99,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "Motoristas removem barreiras e invadem trecho interditado da SP-333 em Echaporã. Fontes consolidadas: Notícias públicas - G1. Localização aproximada pelo corredor monitorado.8 h. Rastreio: primeiro registro em 2026-12-30T16:49:01Z; ativo há 8.8 h.",
+    "description": "Motoristas removem barreiras e invadem trecho interditado da SP-333 em Echaporã. Fontes consolidadas: Notícias públicas - G1. Localização aproximada pelo corredor monitorado.8 h.8 h. Rastreio: primeiro registro em 2026-12-30T16:49:01Z; ativo há 8.8 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -81,13 +84,15 @@
     "newsFreshnessHours": 8.76,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-30T16:49:01Z",
-    "last_seen_at": "2026-12-31T01:34:53Z",
-    "active_duration_hours": 8.76,
+    "last_seen_at": "2026-12-31T01:35:10Z",
+    "active_duration_hours": 8.77,
     "active_duration_label": "8.8 h",
     "lifecycle_status": "active",
     "tracker_reason": "seen_in_current_feed",
     "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
-    "detectedRoad": "SP-333"
+    "detectedRoad": "SP-333",
+    "news_signature": "7473988074a5b82d74628288",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -99,7 +104,7 @@
     "lat": -20.848,
     "lon": -41.112,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "Prefeito de Guaçuí cobra ação do DNIT em trecho interditado da BR-482 - A Notícia do Caparaó. Fontes consolidadas: Notícias públicas - A Notícia do Caparaó. Localização aproximada pelo corredor monitorado.0 h. Rastreio: primeiro registro em 2026-12-30T15:35:04Z; ativo há 10.0 h.",
+    "description": "Prefeito de Guaçuí cobra ação do DNIT em trecho interditado da BR-482 - A Notícia do Caparaó. Fontes consolidadas: Notícias públicas - A Notícia do Caparaó. Localização aproximada pelo corredor monitorado.0 h.0 h. Rastreio: primeiro registro em 2026-12-30T15:35:04Z; ativo há 10.0 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -130,8 +135,11 @@
     "active_duration_hours": 10.0,
     "active_duration_label": "10.0 h",
     "lifecycle_status": "active",
-    "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "tracker_reason": "unchanged_public_news_not_reconfirmed",
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "last_confirmed_at": "2026-12-31T01:34:53Z",
+    "news_signature": "0a01f00c2718b475a68be708",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -143,7 +151,7 @@
     "lat": -22.121,
     "lon": -51.393,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "Acesso à SP-270 pela Joaquim Constantino será interditado para obras durante 1 semana - www.imparcial.com.br. Fontes consolidadas: Notícias públicas - www.imparcial.com.br. Localização aproximada pelo corredor monitorado.3 h. Rastreio: primeiro registro em 2026-12-30T15:18:54Z; ativo há 10.3 h.",
+    "description": "Acesso à SP-270 pela Joaquim Constantino será interditado para obras durante 1 semana - www.imparcial.com.br. Fontes consolidadas: Notícias públicas - www.imparcial.com.br. Localização aproximada pelo corredor monitorado.3 h.3 h. Rastreio: primeiro registro em 2026-12-30T15:18:54Z; ativo há 10.3 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -174,8 +182,11 @@
     "active_duration_hours": 10.27,
     "active_duration_label": "10.3 h",
     "lifecycle_status": "active",
-    "tracker_reason": "seen_in_current_feed",
+    "tracker_reason": "unchanged_public_news_not_reconfirmed",
     "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
-    "detectedRoad": "SP-270"
+    "detectedRoad": "SP-270",
+    "last_confirmed_at": "2026-12-31T01:34:53Z",
+    "news_signature": "190244bfbcb7fd7f2aa524f9",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   }
 ]
