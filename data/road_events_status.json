@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T01:33:12Z",
+  "updatedAt": "2026-12-31T08:30:47Z",
   "provider": "TomTom Traffic API + fallback público GDELT/Google News RSS",
   "tomtomKeyConfigured": true,
   "language": "pt-PT",
@@ -9,15 +9,15 @@
   "bboxRequestsPlanned": 130,
   "bboxRequestsSucceeded": 0,
   "rawIncidents": 0,
-  "eventsWritten": 13,
+  "eventsWritten": 6,
   "skippedFinishedOrInvalid": 0,
   "skippedNonBlocking": 0,
   "skippedLocalStreet": 0,
   "publicFallbackUsed": true,
-  "publicFallbackRequestsSucceeded": 3,
-  "publicFallbackRequestFailures": 0,
-  "publicFallbackRawArticles": 227,
-  "publicFallbackEventsWritten": 13,
+  "publicFallbackRequestsSucceeded": 1,
+  "publicFallbackRequestFailures": 2,
+  "publicFallbackRawArticles": 100,
+  "publicFallbackEventsWritten": 6,
   "publicFallbackSkippedNoCorridor": 0,
   "publicFallbackSkippedReleased": 0,
   "keptPreviousOnApiFailure": false,
@@ -1321,6 +1321,8 @@
       ],
       "httpStatus": 403,
       "message": "{\"detailedError\":{\"code\":\"InsufficientFunds\",\"message\":\"You do not have enough credits to perform this action\"}}"
-    }
+    },
+    "gdelt-fallback: HTTP Error 429: Too Many Requests",
+    "google-news-fallback: HTTP Error 429: Too Many Requests"
   ]
 }
