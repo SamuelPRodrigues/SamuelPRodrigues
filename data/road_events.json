@@ -9,7 +9,7 @@
     "lat": -16.686,
     "lon": -49.264,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "BR-153 interditada foi a notícia mais lida de 2026 no Portal; relembre as quatro primeiras. Fontes consolidadas: Notícias públicas - Portal da Cidade - Jacarezinho / PR. Localização aproximada pelo corredor monitorado.6 h. Rastreio: primeiro registro em 2026-12-31T18:42:51Z; ativo há 3.6 h.",
+    "description": "BR-153 interditada foi a notícia mais lida de 2026 no Portal; relembre as quatro primeiras. Fontes consolidadas: Notícias públicas - Portal da Cidade - Jacarezinho / PR. Localização aproximada pelo corredor monitorado.6 h.6 h. Rastreio: primeiro registro em 2026-12-31T18:42:51Z; ativo há 3.6 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -36,12 +36,14 @@
     "newsFreshnessHours": 3.58,
     "newsFreshnessRule": "Notícias públicas rodoviárias só ficam ativas se tiverem até 12h, exceto interdições planejadas dentro do período informado.",
     "first_seen_at": "2026-12-31T18:42:51Z",
-    "last_seen_at": "2026-12-31T22:17:51Z",
-    "active_duration_hours": 3.58,
+    "last_seen_at": "2026-12-31T22:18:05Z",
+    "active_duration_hours": 3.59,
     "active_duration_label": "3.6 h",
     "lifecycle_status": "active",
     "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "news_signature": "d24f6a33f778cebd3f7994fa",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -53,7 +55,7 @@
     "lat": -9.975,
     "lon": -67.824,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "BR-364 é interditada após caminhão carregado com etanol tombar; ninguém ficou ferido - O Bom da Notícia. Fontes consolidadas: Notícias públicas - O Bom da Notícia. Localização aproximada pelo corredor monitorado.6 h. Rastreio: primeiro registro em 2026-12-31T12:43:00Z; ativo há 9.6 h.",
+    "description": "BR-364 é interditada após caminhão carregado com etanol tombar; ninguém ficou ferido - O Bom da Notícia. Fontes consolidadas: Notícias públicas - O Bom da Notícia. Localização aproximada pelo corredor monitorado.6 h.6 h. Rastreio: primeiro registro em 2026-12-31T12:43:00Z; ativo há 9.6 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -84,8 +86,11 @@
     "active_duration_hours": 9.58,
     "active_duration_label": "9.6 h",
     "lifecycle_status": "active",
-    "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "tracker_reason": "unchanged_public_news_not_reconfirmed",
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "last_confirmed_at": "2026-12-31T22:17:51Z",
+    "news_signature": "fdd11c6ce0a8c87805697894",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   },
   {
     "active": true,
@@ -97,7 +102,7 @@
     "lat": -15.601,
     "lon": -56.097,
     "eventType": "Interdição ou bloqueio por notícia pública",
-    "description": "BR-163 ficou totalmente interditada após carreta atravessar a pista em Santa Lúcia - Rádio Clube de Realeza. Fontes consolidadas: Notícias públicas - Rádio Clube de Realeza. Localização aproximada pelo corredor monitorado.6 h. Rastreio: primeiro registro em 2026-12-31T10:43:10Z; ativo há 11.6 h.",
+    "description": "BR-163 ficou totalmente interditada após carreta atravessar a pista em Santa Lúcia - Rádio Clube de Realeza. Fontes consolidadas: Notícias públicas - Rádio Clube de Realeza. Localização aproximada pelo corredor monitorado.6 h.6 h. Rastreio: primeiro registro em 2026-12-31T10:43:10Z; ativo há 11.6 h.",
     "risk": 69,
     "severity": "Alto",
     "severityRule": "Eventos rodoviários de bloqueio/interdição têm teto 69 (Alta).",
@@ -128,7 +133,10 @@
     "active_duration_hours": 11.58,
     "active_duration_label": "11.6 h",
     "lifecycle_status": "active",
-    "tracker_reason": "seen_in_current_feed",
-    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente."
+    "tracker_reason": "unchanged_public_news_not_reconfirmed",
+    "newsLifecycleRule": "Notícias públicas rodoviárias ativas precisam ter até 12h, exceto quando há plannedEndAt ainda vigente.",
+    "last_confirmed_at": "2026-12-31T22:17:51Z",
+    "news_signature": "c1016dd78214b45bf2219fe0",
+    "news_signature_policy": "Mesma matéria não reconfirma evento; apenas URL, título, data ou fonte nova renova last_seen_at."
   }
 ]
